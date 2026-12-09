@@ -42,7 +42,14 @@ def _sanitize_folder_name(name):
 
 
 def _normalize_text(s):
-    """Normaliza texto para comparacion (sin acentos, minusculas)."""
+    """Normaliza texto para comparacion (sin acentos, minusculas).
+
+    v3.9: MANTIENE caracteres Unicode (cirílico, japonés, chino, etc.).
+    Antes se usaba `[^a-z0-9\\s]` que eliminaba TODO lo non-ASCII, así que
+    títulos como "Тоска" o "怪物" se normalizaban a "" y no matcheaban
+    con las playlists guardadas, haciendo que el organizador omitiera
+    canciones con títulos en otros idiomas.
+    """
     import unicodedata
     if not s:
         return ''
@@ -52,7 +59,8 @@ def _normalize_text(s):
     s = re.sub(r'\([^)]*\)', '', s)
     s = re.sub(r'\[[^]]*\]', '', s)
     s = re.sub(r'\b(feat|ft)\b\.?', '', s)
-    s = re.sub(r'[^a-z0-9\s]', '', s)
+    # v3.9: mantener letras y dígitos Unicode (NO solo ASCII).
+    s = re.sub(r'[^\w\s]', '', s, flags=re.UNICODE)
     s = re.sub(r'\s+', ' ', s).strip()
     return s
 
@@ -74,15 +82,27 @@ def build_move_plan(base_dir, options=None):
                 - 'first': mover a la primera playlist
                 - 'all': copiar a todas las playlists
                 - 'none': dejar donde esta
+            - 'playlist_filter' (str|None): v3.8 si se setea, SOLO se
+              procesan las canciones que aparecen en esa playlist (id).
+              Las demas se ignoran completamente (no aparecen en el plan).
+              Util para organizar de a una playlist a la vez.
+            - 'skip_if_already_in_playlist_folder' (bool, default True):
+              v3.8 si True, las canciones que ya estan dentro de una
+              subcarpeta cuyo nombre coincide con el de su playlist se
+              marcan como 'skip' con reason='already_in_place' en vez
+              de moverlas otra vez a la misma carpeta.
 
     Returns:
         dict con:
           - 'moves': lista de movimientos propuestos
               [{file, current_path, new_path, playlists: [{id,name,platform}],
-                action: 'move'|'copy'|'skip'|'ask', conflict: bool}]
+                action: 'move'|'copy'|'skip'|'ask', conflict: bool,
+                reason: str|None (v3.8: 'already_in_place' si ya esta en su carpeta)}]
           - 'unmatched_count': cuantas no estan en ninguna playlist
           - 'single_playlist_count': cuantas estan en 1 playlist
           - 'multi_playlist_count': cuantas estan en 2+ playlists
+          - 'already_in_place_count' (v3.8): cuantas ya estaban en su carpeta
+          - 'filtered_out_count' (v3.8): cuantas se ignoraron por playlist_filter
           - 'total_files': total de archivos locales
           - 'error': None o mensaje
     """
@@ -92,6 +112,9 @@ def build_move_plan(base_dir, options=None):
         options = {}
     move_unmatched = options.get('move_unmatched', False)
     duplicate_policy = options.get('duplicate_policy', 'ask')
+    # v3.8: opciones nuevas
+    playlist_filter = options.get('playlist_filter', None)  # id o None
+    skip_if_already = options.get('skip_if_already_in_playlist_folder', True)
 
     # Necesitamos acceso a LAST_SCAN. Lo recibimos como argumento.
     files = options.get('files', [])
@@ -128,6 +151,24 @@ def build_move_plan(base_dir, options=None):
     unmatched_count = 0
     single_count = 0
     multi_count = 0
+    already_in_place_count = 0  # v3.8
+    filtered_out_count = 0      # v3.8
+
+    # v3.8: helper para detectar si un archivo ya está en una carpeta con
+    # el nombre de su playlist. Comparamos el nombre de la carpeta padre
+    # (sin sanitizar vs sanitizado) con el nombre de la playlist sanitizado.
+    def _is_already_in_playlist_folder(current_path, playlist_name):
+        """Devuelve True si la carpeta padre del archivo coincide (case-
+        insensitive, sin caracteres invalidos) con el nombre sanitizado
+        de la playlist."""
+        if not current_path or not playlist_name:
+            return False
+        parent_dir = os.path.basename(os.path.dirname(current_path))
+        if not parent_dir:
+            return False
+        sanitized_pl = _sanitize_folder_name(playlist_name)
+        # Comparación case-insensitive (Windows es case-insensitive)
+        return parent_dir.lower() == sanitized_pl.lower()
 
     for f in files:
         title_norm = _normalize_text(f.get('name', ''))
@@ -140,6 +181,16 @@ def build_move_plan(base_dir, options=None):
             if p['id'] in playlists_map and p['id'] not in seen_ids:
                 valid_playlists.append(p)
                 seen_ids.add(p['id'])
+
+        # v3.8: aplicar playlist_filter si está seteado
+        if playlist_filter:
+            if not any(p['id'] == playlist_filter for p in valid_playlists):
+                # Esta canción NO está en la playlist seleccionada → ignorar
+                filtered_out_count += 1
+                continue
+            # Filtrar para que solo cuente la playlist seleccionada
+            # (así el plan la trata como "single playlist")
+            valid_playlists = [p for p in valid_playlists if p['id'] == playlist_filter]
 
         current_path = f.get('path', '')
         filename = os.path.basename(current_path)
@@ -157,6 +208,7 @@ def build_move_plan(base_dir, options=None):
                     'playlists': [],
                     'action': 'move',
                     'conflict': False,
+                    'reason': None,
                 })
             else:
                 moves.append({
@@ -166,6 +218,7 @@ def build_move_plan(base_dir, options=None):
                     'playlists': [],
                     'action': 'skip',
                     'conflict': False,
+                    'reason': None,
                 })
         elif len(valid_playlists) == 1:
             # Esta en 1 playlist: mover directo
@@ -173,14 +226,29 @@ def build_move_plan(base_dir, options=None):
             pl = valid_playlists[0]
             target_dir = os.path.join(base_dir, _sanitize_folder_name(pl['name']))
             new_path = os.path.join(target_dir, filename)
-            moves.append({
-                'file': f,
-                'current_path': current_path,
-                'new_path': new_path,
-                'playlists': [{'id': pl['id'], 'name': pl['name'], 'platform': pl['platform']}],
-                'action': 'move',
-                'conflict': False,
-            })
+
+            # v3.8: detectar si ya está en la carpeta de su playlist
+            if skip_if_already and _is_already_in_playlist_folder(current_path, pl['name']):
+                already_in_place_count += 1
+                moves.append({
+                    'file': f,
+                    'current_path': current_path,
+                    'new_path': current_path,
+                    'playlists': [{'id': pl['id'], 'name': pl['name'], 'platform': pl['platform']}],
+                    'action': 'skip',
+                    'conflict': False,
+                    'reason': 'already_in_place',
+                })
+            else:
+                moves.append({
+                    'file': f,
+                    'current_path': current_path,
+                    'new_path': new_path,
+                    'playlists': [{'id': pl['id'], 'name': pl['name'], 'platform': pl['platform']}],
+                    'action': 'move',
+                    'conflict': False,
+                    'reason': None,
+                })
         else:
             # Esta en varias playlists
             multi_count += 1
@@ -191,27 +259,63 @@ def build_move_plan(base_dir, options=None):
                 pl = valid_playlists[0]
                 target_dir = os.path.join(base_dir, _sanitize_folder_name(pl['name']))
                 new_path = os.path.join(target_dir, filename)
-                moves.append({
-                    'file': f,
-                    'current_path': current_path,
-                    'new_path': new_path,
-                    'playlists': pl_infos,
-                    'action': 'move',
-                    'conflict': False,
-                })
-            elif duplicate_policy == 'all':
-                # Copiar a todas las playlists (la primera es move, el resto copy)
-                first = True
-                for pl in valid_playlists:
-                    target_dir = os.path.join(base_dir, _sanitize_folder_name(pl['name']))
-                    new_path = os.path.join(target_dir, filename)
+                # v3.8: check ya-en-su-carpeta también para multi (primera)
+                if skip_if_already and _is_already_in_playlist_folder(current_path, pl['name']):
+                    already_in_place_count += 1
+                    moves.append({
+                        'file': f,
+                        'current_path': current_path,
+                        'new_path': current_path,
+                        'playlists': pl_infos,
+                        'action': 'skip',
+                        'conflict': False,
+                        'reason': 'already_in_place',
+                    })
+                else:
                     moves.append({
                         'file': f,
                         'current_path': current_path,
                         'new_path': new_path,
                         'playlists': pl_infos,
-                        'action': 'copy' if not first else 'move',
+                        'action': 'move',
                         'conflict': False,
+                        'reason': None,
+                    })
+            elif duplicate_policy == 'all':
+                # Copiar a todas las playlists (la primera es move, el resto copy)
+                # v3.8: si ya está en la primera playlist, todas son 'copy'
+                first_pl = valid_playlists[0]
+                already_in_first = (skip_if_already and
+                                    _is_already_in_playlist_folder(current_path, first_pl['name']))
+                if already_in_first:
+                    already_in_place_count += 1
+                first = True
+                for pl in valid_playlists:
+                    target_dir = os.path.join(base_dir, _sanitize_folder_name(pl['name']))
+                    new_path = os.path.join(target_dir, filename)
+                    # La primera playlist: si ya está ahí, skip; si no, move
+                    # Las siguientes: copy siempre
+                    if first:
+                        if already_in_first:
+                            action = 'skip'
+                            reason = 'already_in_place'
+                            dst = current_path
+                        else:
+                            action = 'move'
+                            reason = None
+                            dst = new_path
+                    else:
+                        action = 'copy'
+                        reason = None
+                        dst = new_path
+                    moves.append({
+                        'file': f,
+                        'current_path': current_path,
+                        'new_path': dst,
+                        'playlists': pl_infos,
+                        'action': action,
+                        'conflict': False,
+                        'reason': reason,
                     })
                     first = False
             elif duplicate_policy == 'none':
@@ -222,6 +326,7 @@ def build_move_plan(base_dir, options=None):
                     'playlists': pl_infos,
                     'action': 'skip',
                     'conflict': False,
+                    'reason': None,
                 })
             else:  # 'ask'
                 moves.append({
@@ -231,6 +336,7 @@ def build_move_plan(base_dir, options=None):
                     'playlists': pl_infos,
                     'action': 'ask',
                     'conflict': True,
+                    'reason': None,
                 })
 
     return {
@@ -238,6 +344,8 @@ def build_move_plan(base_dir, options=None):
         'unmatched_count': unmatched_count,
         'single_playlist_count': single_count,
         'multi_playlist_count': multi_count,
+        'already_in_place_count': already_in_place_count,  # v3.8
+        'filtered_out_count': filtered_out_count,           # v3.8
         'total_files': len(files),
         'error': None,
     }

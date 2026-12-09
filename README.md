@@ -1,4 +1,4 @@
-# Music Manager v3.7.2
+# Music Manager v3.8
 
 Aplicacion web local para gestionar tu biblioteca musical: ver todos tus
 archivos de audio, compararlos con playlists publicas de YouTube Music o
@@ -6,11 +6,25 @@ Spotify, comparar carpetas (PC vs DAP), generar dummies para Spotiflac,
 generar playlists M3U para el Hiby R1, buscar canciones en playlists
 guardadas, marcar matches manuales, guardar accesos directos a playlists,
 detectar duplicados, reproducir canciones, editar metadata + caratulas +
-letras masivamente, ver canciones eliminadas, organizar por carpetas,
-acceder a un indice de sitios para descargar musica FLAC,
-**sincronizar carpetas A → B** (copia, borrar, mover, actualizar metadatos).
+letras masivamente, ver canciones eliminadas, organizar por carpetas
+(**de a una playlist a la vez**), acceder a un indice de sitios para
+descargar musica FLAC, sincronizar carpetas A → B.
 
-## Novedades en v3.7.2
+## Novedades en v3.8
+
+- **Organizar: selector de playlist**. Ahora puedes elegir procesar SOLO
+  una playlist en vez de todo masivo. Las canciones que no están en la
+  playlist seleccionada se ignoran completamente (no aparecen en el plan).
+- **Organizar: detección "ya en su lugar"**. Si una canción ya está dentro
+  de una subcarpeta cuyo nombre coincide con el de su playlist, se marca
+  con badge azul "✓ Ya en su lugar" y NO se mueve (activado por defecto,
+  configurable). La fila aparece levemente atenuada para indicarlo.
+- **Organizar: nuevos stats**. El resumen ahora muestra "Ya en su carpeta"
+  y (cuando aplica el filtro) "Filtradas (otra playlist)".
+- Funciona con la lógica v3.4 intacta: las opciones nuevas son aditivas,
+  si no se setean el comportamiento es igual que antes.
+
+## Novedades en v3.7.6
 
 - **Bugfix crítico M4A + sync**: `MP4Cover.FMT_PNG` y `MP4Cover.FMT_JPEG`
   ya no existen en mutagen 1.47+ (se renombraron a `FORMAT_PNG`/`FORMAT_JPEG`).

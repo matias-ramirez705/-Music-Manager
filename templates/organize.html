@@ -34,6 +34,15 @@
         <!-- Opciones avanzadas -->
         <div class="organizer-options">
             <div class="option-group">
+                <label for="playlist-filter">Procesar solo una playlist:</label>
+                <select id="playlist-filter" class="filter-select">
+                    <option value="">— Todas las playlists —</option>
+                </select>
+                <span class="help-text" style="font-size:11px; color:var(--text-muted); display:block; margin-top:2px;">
+                    v3.8: elige una playlist para organizar solo sus canciones (las demás se ignoran).
+                </span>
+            </div>
+            <div class="option-group">
                 <label>Canciones en varias playlists:</label>
                 <select id="duplicate-policy" class="filter-select">
                     <option value="ask" selected>Preguntar una por una</option>
@@ -41,6 +50,15 @@
                     <option value="all">Copiar a todas las playlists</option>
                     <option value="none">Dejar donde están</option>
                 </select>
+            </div>
+            <div class="option-group">
+                <label>
+                    <input type="checkbox" id="skip-already-in-folder" checked>
+                    No mover canciones que ya están en la carpeta de su playlist
+                </label>
+                <span class="help-text" style="font-size:11px; color:var(--text-muted); display:block; margin-top:2px;">
+                    v3.8: si una canción ya está dentro de una subcarpeta con el nombre de su playlist, se marca como "ya en su lugar" y no se mueve.
+                </span>
             </div>
             <div class="option-group">
                 <label>
@@ -68,6 +86,14 @@
         <div class="stat">
             <span class="stat-label">Sin playlist</span>
             <span class="stat-value" id="stat-unmatched">0</span>
+        </div>
+        <div class="stat">
+            <span class="stat-label">Ya en su carpeta</span>
+            <span class="stat-value" id="stat-already-in-place" style="color: var(--info);">0</span>
+        </div>
+        <div class="stat" id="stat-filtered-out-wrap" style="display:none;">
+            <span class="stat-label">Filtradas (otra playlist)</span>
+            <span class="stat-value" id="stat-filtered-out" style="color: var(--text-muted);">0</span>
         </div>
     </div>
 
@@ -120,5 +146,5 @@
 {% endblock %}
 
 {% block scripts %}
-<script src="{{ url_for('static', filename='js/organize.js') }}?v=219"></script>
+<script src="{{ url_for('static', filename='js/organize.js') }}?v=222"></script>
 {% endblock %}

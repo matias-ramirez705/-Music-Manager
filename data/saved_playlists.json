@@ -1,12 +1,1139 @@
 {
   "playlists": [
     {
-      "id": "94095eff05f7",
+      "id": "237d212c8640",
       "platform": "youtube",
-      "name": "0 - YT 2026-2",
+      "name": "0 - 2026-2 YT",
       "uploader": "Matías Ignacio Ramírez Benavides",
       "url": "https://music.youtube.com/playlist?list=PLJCkad8TrnTCyG_yA6A5uOPq_31IYpn-4",
       "tracks": [
+        {
+          "title": "loveshy - Like That (Lyric Video)",
+          "artist": "loveshy",
+          "duration": 147.0,
+          "url": "https://www.youtube.com/watch?v=LGM2MTmpQUc",
+          "video_id": "LGM2MTmpQUc"
+        },
+        {
+          "title": "Deal with the Devil",
+          "artist": "Jfarrari",
+          "duration": 185.0,
+          "url": "https://www.youtube.com/watch?v=riNTuaVa4_0",
+          "video_id": "riNTuaVa4_0"
+        },
+        {
+          "title": "Hit The Floor",
+          "artist": "Bullet For My Valentine",
+          "duration": 211.0,
+          "url": "https://www.youtube.com/watch?v=oRrigJKuQ2A",
+          "video_id": "oRrigJKuQ2A"
+        },
+        {
+          "title": "Hungry Like the Wolf",
+          "artist": "Duran Duran",
+          "duration": 210.0,
+          "url": "https://www.youtube.com/watch?v=qumO-vBey2Q",
+          "video_id": "qumO-vBey2Q"
+        },
+        {
+          "title": "Ender Ember",
+          "artist": "MYTH & ROID Official Channel",
+          "duration": 242.0,
+          "url": "https://www.youtube.com/watch?v=qbK18D6DgA4",
+          "video_id": "qbK18D6DgA4"
+        },
+        {
+          "title": "Nohr - 'The Sun' (Official Video)",
+          "artist": "Nohr",
+          "duration": 148.0,
+          "url": "https://www.youtube.com/watch?v=Lv3Vsufpx_U",
+          "video_id": "Lv3Vsufpx_U"
+        },
+        {
+          "title": "i'm lost",
+          "artist": "Nuwei",
+          "duration": 247.0,
+          "url": "https://www.youtube.com/watch?v=F1jR5WYrqLk",
+          "video_id": "F1jR5WYrqLk"
+        },
+        {
+          "title": "twisted",
+          "artist": "Siamese",
+          "duration": 227.0,
+          "url": "https://www.youtube.com/watch?v=u9ZXcXgVSo0",
+          "video_id": "u9ZXcXgVSo0"
+        },
+        {
+          "title": "Phone Cracks",
+          "artist": "lolwtfitsjake",
+          "duration": 131.0,
+          "url": "https://www.youtube.com/watch?v=XkJKr0Wo4bQ",
+          "video_id": "XkJKr0Wo4bQ"
+        },
+        {
+          "title": "Bad Vibe",
+          "artist": "Smash Into Pieces",
+          "duration": 197.0,
+          "url": "https://www.youtube.com/watch?v=CrxJVnKfyPQ",
+          "video_id": "CrxJVnKfyPQ"
+        },
+        {
+          "title": "nevermore",
+          "artist": "Siamese",
+          "duration": 203.0,
+          "url": "https://www.youtube.com/watch?v=ecLg18WmyFA",
+          "video_id": "ecLg18WmyFA"
+        },
+        {
+          "title": "Don't Let Me Go",
+          "artist": "Grabbitz",
+          "duration": 259.0,
+          "url": "https://www.youtube.com/watch?v=2c3nG2WMltM",
+          "video_id": "2c3nG2WMltM"
+        },
+        {
+          "title": "If You Don't Mind",
+          "artist": "Unlike Pluto",
+          "duration": 205.0,
+          "url": "https://www.youtube.com/watch?v=IkfnlkV59r4",
+          "video_id": "IkfnlkV59r4"
+        },
+        {
+          "title": "INVISIBLE",
+          "artist": "Duran Duran",
+          "duration": 192.0,
+          "url": "https://www.youtube.com/watch?v=NRtnUVaRwXM",
+          "video_id": "NRtnUVaRwXM"
+        },
+        {
+          "title": "You Can't Fix a Hole in the Head",
+          "artist": "Derek Pope",
+          "duration": 158.0,
+          "url": "https://www.youtube.com/watch?v=1up7EXUZpGU",
+          "video_id": "1up7EXUZpGU"
+        },
+        {
+          "title": "If The Sun Burns Out Tonight (feat. Oli Sykes & Courtney LaPlante)",
+          "artist": "VALORANT - Topic",
+          "duration": 227.0,
+          "url": "https://www.youtube.com/watch?v=RlPpn6dAhWs",
+          "video_id": "RlPpn6dAhWs"
+        },
+        {
+          "title": "Unlike Pluto - Dumb",
+          "artist": "Unlike Pluto",
+          "duration": 220.0,
+          "url": "https://www.youtube.com/watch?v=t3ya67bnMDY",
+          "video_id": "t3ya67bnMDY"
+        },
+        {
+          "title": "Goodbye",
+          "artist": "Unlike Pluto",
+          "duration": 201.0,
+          "url": "https://www.youtube.com/watch?v=G2REJQ4knRc",
+          "video_id": "G2REJQ4knRc"
+        },
+        {
+          "title": "Werewolf (feat. Bring Me The Horizon)",
+          "artist": "LIL UZI VERT",
+          "duration": 240.0,
+          "url": "https://www.youtube.com/watch?v=ysqsM9kxLBs",
+          "video_id": "ysqsM9kxLBs"
+        },
+        {
+          "title": "Animals",
+          "artist": "Nickelback",
+          "duration": 187.0,
+          "url": "https://www.youtube.com/watch?v=HbH_20Lt8lg",
+          "video_id": "HbH_20Lt8lg"
+        },
+        {
+          "title": "Dramma",
+          "artist": "R3HAB",
+          "duration": 210.0,
+          "url": "https://www.youtube.com/watch?v=NHUEAbnrGUs",
+          "video_id": "NHUEAbnrGUs"
+        },
+        {
+          "title": "Не Вдвоем / Ne Vdvoem",
+          "artist": "Molchat Doma",
+          "duration": 291.0,
+          "url": "https://www.youtube.com/watch?v=Yh8YUck9aBM",
+          "video_id": "Yh8YUck9aBM"
+        },
+        {
+          "title": "1991 & Grace Barton - Stars Align",
+          "artist": "UKF Drum & Bass",
+          "duration": 213.0,
+          "url": "https://www.youtube.com/watch?v=LJJ4cJzpjKk",
+          "video_id": "LJJ4cJzpjKk"
+        },
+        {
+          "title": "T & Sugah x  CMD/CTRL - Silver Lining",
+          "artist": "Liquicity",
+          "duration": 182.0,
+          "url": "https://www.youtube.com/watch?v=w2ekC3gxTBk",
+          "video_id": "w2ekC3gxTBk"
+        },
+        {
+          "title": "Cjbeards - Sleepwalker (Official Video)",
+          "artist": "Cjbeards",
+          "duration": 193.0,
+          "url": "https://www.youtube.com/watch?v=IEgCLMtQ-MY",
+          "video_id": "IEgCLMtQ-MY"
+        },
+        {
+          "title": "neversince",
+          "artist": "Bad Computer",
+          "duration": 170.0,
+          "url": "https://www.youtube.com/watch?v=qgpTaR_2p-w",
+          "video_id": "qgpTaR_2p-w"
+        },
+        {
+          "title": "WHEN EVERYTHING IS STILL",
+          "artist": "We Came As Romans",
+          "duration": 207.0,
+          "url": "https://www.youtube.com/watch?v=28MWd9DaCDY",
+          "video_id": "28MWd9DaCDY"
+        },
+        {
+          "title": "fallen angel",
+          "artist": "STM",
+          "duration": 235.0,
+          "url": "https://www.youtube.com/watch?v=bRbDnYrNdJM",
+          "video_id": "bRbDnYrNdJM"
+        },
+        {
+          "title": "Crown The Empire - violet (Official Music Video)",
+          "artist": "CrownTheEmpire",
+          "duration": 222.0,
+          "url": "https://www.youtube.com/watch?v=EgJAtFm_HS0",
+          "video_id": "EgJAtFm_HS0"
+        },
+        {
+          "title": "1991 & Grace Barton - Stars Align",
+          "artist": "1991",
+          "duration": 213.0,
+          "url": "https://www.youtube.com/watch?v=ONDPElZTaeg",
+          "video_id": "ONDPElZTaeg"
+        },
+        {
+          "title": "You Already Know",
+          "artist": "Closure",
+          "duration": 217.0,
+          "url": "https://www.youtube.com/watch?v=jveWrkhJuDo",
+          "video_id": "jveWrkhJuDo"
+        },
+        {
+          "title": "R3DN1K - Neverland",
+          "artist": "R3DN1K",
+          "duration": 195.0,
+          "url": "https://www.youtube.com/watch?v=2Vq-i3r0peI",
+          "video_id": "2Vq-i3r0peI"
+        },
+        {
+          "title": "Royal Blood - The Closer (Lyric Video)",
+          "artist": "Royal Blood",
+          "duration": 224.0,
+          "url": "https://www.youtube.com/watch?v=VGxr37157Bo",
+          "video_id": "VGxr37157Bo"
+        },
+        {
+          "title": "Layto - \"Blood in the River\" (Official Lyric Video)",
+          "artist": "Layto",
+          "duration": 174.0,
+          "url": "https://www.youtube.com/watch?v=ntvfPVYbi-I",
+          "video_id": "ntvfPVYbi-I"
+        },
+        {
+          "title": "The Interrupters - \"Back From The Dead\"",
+          "artist": "The Interrupters",
+          "duration": 225.0,
+          "url": "https://www.youtube.com/watch?v=dnF2O-4irMo",
+          "video_id": "dnF2O-4irMo"
+        },
+        {
+          "title": "Royal Blood - Mother Never Told You (Official Lyric Video)",
+          "artist": "Royal Blood",
+          "duration": 180.0,
+          "url": "https://www.youtube.com/watch?v=Y9oQFpblqzM",
+          "video_id": "Y9oQFpblqzM"
+        },
+        {
+          "title": "Blind Channel - Messiah (Official Music Video)",
+          "artist": "Blind Channel",
+          "duration": 191.0,
+          "url": "https://www.youtube.com/watch?v=-ySBGGi_rN8",
+          "video_id": "-ySBGGi_rN8"
+        },
+        {
+          "title": "Koven - sHow me heAVEn (Official Lyric Video)",
+          "artist": "KovenUKMusic",
+          "duration": 198.0,
+          "url": "https://www.youtube.com/watch?v=Qx-ckVxiga4",
+          "video_id": "Qx-ckVxiga4"
+        },
+        {
+          "title": "Royal Blood - Take 'Em All (Lyric Video)",
+          "artist": "Royal Blood",
+          "duration": 191.0,
+          "url": "https://www.youtube.com/watch?v=RRr2-7eBLU4",
+          "video_id": "RRr2-7eBLU4"
+        },
+        {
+          "title": "ARTBAT, 7 SKIES, Sadie Rose Van – Mi Amor | Visualiser",
+          "artist": "ARTBAT",
+          "duration": 208.0,
+          "url": "https://www.youtube.com/watch?v=wqKagwr-CGs",
+          "video_id": "wqKagwr-CGs"
+        },
+        {
+          "title": "Royal Blood - Swallow The Bomb (Official Video)",
+          "artist": "Royal Blood",
+          "duration": 201.0,
+          "url": "https://www.youtube.com/watch?v=b2oRuOk3d4s",
+          "video_id": "b2oRuOk3d4s"
+        },
+        {
+          "title": "Golden Chain",
+          "artist": "8 Graves",
+          "duration": 218.0,
+          "url": "https://www.youtube.com/watch?v=DuGcWeTtPN8",
+          "video_id": "DuGcWeTtPN8"
+        },
+        {
+          "title": "Get By",
+          "artist": "Jfarrari",
+          "duration": 202.0,
+          "url": "https://www.youtube.com/watch?v=CA2geEppHew",
+          "video_id": "CA2geEppHew"
+        },
+        {
+          "title": "Dumb",
+          "artist": "Unlike Pluto",
+          "duration": 220.0,
+          "url": "https://www.youtube.com/watch?v=YD0wfkod7CI",
+          "video_id": "YD0wfkod7CI"
+        },
+        {
+          "title": "ONE MORE TIME",
+          "artist": "Ninth Key",
+          "duration": 162.0,
+          "url": "https://www.youtube.com/watch?v=qydYiMCHqa0",
+          "video_id": "qydYiMCHqa0"
+        },
+        {
+          "title": "Borderline",
+          "artist": "Tame Impala",
+          "duration": 238.0,
+          "url": "https://www.youtube.com/watch?v=rymYToIEL9o",
+          "video_id": "rymYToIEL9o"
+        },
+        {
+          "title": "NOBODY",
+          "artist": "ZEP",
+          "duration": 161.0,
+          "url": "https://www.youtube.com/watch?v=EcHNu0N9en0",
+          "video_id": "EcHNu0N9en0"
+        },
+        {
+          "title": "Self Aware",
+          "artist": "Temper City",
+          "duration": 181.0,
+          "url": "https://www.youtube.com/watch?v=R-hYM3BqTbA",
+          "video_id": "R-hYM3BqTbA"
+        },
+        {
+          "title": "San Marcos",
+          "artist": "Jfarrari",
+          "duration": 202.0,
+          "url": "https://www.youtube.com/watch?v=9vWc9ni7kys",
+          "video_id": "9vWc9ni7kys"
+        },
+        {
+          "title": "Don't Disappear",
+          "artist": "Zen_it",
+          "duration": 137.0,
+          "url": "https://www.youtube.com/watch?v=NhCIzg3PSIU",
+          "video_id": "NhCIzg3PSIU"
+        },
+        {
+          "title": "Andromedik - Feel For You (ft. BARBZ)",
+          "artist": "UKF Drum & Bass",
+          "duration": 194.0,
+          "url": "https://www.youtube.com/watch?v=jO2A7OKo9BE",
+          "video_id": "jO2A7OKo9BE"
+        },
+        {
+          "title": "You Can't Run From Me (from Cyberpunk: Edgerunners Season 2)",
+          "artist": "Rico Nasty",
+          "duration": 235.0,
+          "url": "https://www.youtube.com/watch?v=G63iPGvgGYs",
+          "video_id": "G63iPGvgGYs"
+        },
+        {
+          "title": "Timmy Trumpet x bradeazy (feat. Richard Judge) - Roses [Official Audio]",
+          "artist": "Timmy Trumpet",
+          "duration": 165.0,
+          "url": "https://www.youtube.com/watch?v=ZlWAR-cvGy8",
+          "video_id": "ZlWAR-cvGy8"
+        },
+        {
+          "title": "Timmy Trumpet x Frank Walker - All My Life (feat. John Martin) [Official Live Video]",
+          "artist": "Spinnin' Records",
+          "duration": 175.0,
+          "url": "https://www.youtube.com/watch?v=6WEjNIp8OZw",
+          "video_id": "6WEjNIp8OZw"
+        },
+        {
+          "title": "Timmy Trumpet x Alle Farben (feat. ALEXX) - Chase The Feeling [Official Video]",
+          "artist": "Timmy Trumpet",
+          "duration": 150.0,
+          "url": "https://www.youtube.com/watch?v=mmtc-b0gTCo",
+          "video_id": "mmtc-b0gTCo"
+        },
+        {
+          "title": "Timmy Trumpet (feat. Oaks) - Not A Place [Official Lyric Video]",
+          "artist": "Timmy Trumpet",
+          "duration": 163.0,
+          "url": "https://www.youtube.com/watch?v=4Q-IuDtF3WQ",
+          "video_id": "4Q-IuDtF3WQ"
+        },
+        {
+          "title": "Unlike Pluto - Power",
+          "artist": "Unlike Pluto",
+          "duration": 171.0,
+          "url": "https://www.youtube.com/watch?v=UPiK19L7Kg4",
+          "video_id": "UPiK19L7Kg4"
+        },
+        {
+          "title": "Esperando",
+          "artist": "Vacíos Cuerpos",
+          "duration": 205.0,
+          "url": "https://www.youtube.com/watch?v=IQtC1aLUgW0",
+          "video_id": "IQtC1aLUgW0"
+        },
+        {
+          "title": "Music Video made with 300 of my fans [RELIEVE THE PRESSURE]",
+          "artist": "Venjent",
+          "duration": 212.0,
+          "url": "https://www.youtube.com/watch?v=gaqSkKxQeq0",
+          "video_id": "gaqSkKxQeq0"
+        },
+        {
+          "title": "Sota & Circadian - Sleep Forever (ft. Deaf Havana)",
+          "artist": "UKF Drum & Bass",
+          "duration": 277.0,
+          "url": "https://www.youtube.com/watch?v=4WY9J_yXj8M",
+          "video_id": "4WY9J_yXj8M"
+        },
+        {
+          "title": "BUNT. - Source Of Happiness (Lyric Video)",
+          "artist": "BUNT. Music",
+          "duration": 147.0,
+          "url": "https://www.youtube.com/watch?v=Yyp-U2cb7Ss",
+          "video_id": "Yyp-U2cb7Ss"
+        },
+        {
+          "title": "LEAP - \"Bury Me\" (Lyric Video)",
+          "artist": "LEAP",
+          "duration": 210.0,
+          "url": "https://www.youtube.com/watch?v=FPNcRxwKEpU",
+          "video_id": "FPNcRxwKEpU"
+        },
+        {
+          "title": "Mr America",
+          "artist": "Normandie",
+          "duration": 207.0,
+          "url": "https://www.youtube.com/watch?v=rfzeR2mQmPk",
+          "video_id": "rfzeR2mQmPk"
+        },
+        {
+          "title": "ELEZO - Stop falling ( Official Vidéo )",
+          "artist": "ELEZO",
+          "duration": 220.0,
+          "url": "https://www.youtube.com/watch?v=AO0AYtrn840",
+          "video_id": "AO0AYtrn840"
+        },
+        {
+          "title": "Johnny Goth - Blood (Album Visualizer)",
+          "artist": "JOHNNY GOTH",
+          "duration": 165.0,
+          "url": "https://www.youtube.com/watch?v=I8VVRlSVFM4",
+          "video_id": "I8VVRlSVFM4"
+        },
+        {
+          "title": "Will I Be Alright (feat. Martin Jasper)",
+          "artist": "Timmy Trumpet",
+          "duration": 219.0,
+          "url": "https://www.youtube.com/watch?v=Edhi2BqEpUc",
+          "video_id": "Edhi2BqEpUc"
+        },
+        {
+          "title": "SCARED 2 DEATH",
+          "artist": "Ryan Oakes",
+          "duration": 153.0,
+          "url": "https://www.youtube.com/watch?v=Tn_0JSUag9E",
+          "video_id": "Tn_0JSUag9E"
+        },
+        {
+          "title": "The Animal Inside",
+          "artist": "O.N.I",
+          "duration": 199.0,
+          "url": "https://www.youtube.com/watch?v=FLKEYq4-qsI",
+          "video_id": "FLKEYq4-qsI"
+        },
+        {
+          "title": "Никого не люблю (Слова - З. Гиппиус)",
+          "artist": "FIZICA - Topic",
+          "duration": 172.0,
+          "url": "https://www.youtube.com/watch?v=a0aNAQSJnu0",
+          "video_id": "a0aNAQSJnu0"
+        },
+        {
+          "title": "Hold On",
+          "artist": "Lavern",
+          "duration": 181.0,
+          "url": "https://www.youtube.com/watch?v=V5lS98Nys68",
+          "video_id": "V5lS98Nys68"
+        },
+        {
+          "title": "Temper City - Sex & Drugs (Official Video)",
+          "artist": "Temper City",
+          "duration": 197.0,
+          "url": "https://www.youtube.com/watch?v=P6hRwlLHW-E",
+          "video_id": "P6hRwlLHW-E"
+        },
+        {
+          "title": "Vacíos Cuerpos - Volviéndome Loco (Video Oficial)",
+          "artist": "Vacíos Cuerpos",
+          "duration": 166.0,
+          "url": "https://www.youtube.com/watch?v=TqbLI-TXBXM",
+          "video_id": "TqbLI-TXBXM"
+        },
+        {
+          "title": "SADSVIT x FIINKA H265 LONG",
+          "artist": "FІЇNKA",
+          "duration": 189.0,
+          "url": "https://www.youtube.com/watch?v=aau4OiGcr20",
+          "video_id": "aau4OiGcr20"
+        },
+        {
+          "title": "Imagine That",
+          "artist": "Venjent",
+          "duration": 185.0,
+          "url": "https://www.youtube.com/watch?v=b7P0jCrAuuU",
+          "video_id": "b7P0jCrAuuU"
+        },
+        {
+          "title": "Northlane - Deathwish [Official Visualiser]",
+          "artist": "Northlane",
+          "duration": 248.0,
+          "url": "https://www.youtube.com/watch?v=KVfjmiDzi4s",
+          "video_id": "KVfjmiDzi4s"
+        },
+        {
+          "title": "Shapeshift ft. The Midnight (The Midnight Remix)",
+          "artist": "Dayseeker",
+          "duration": 250.0,
+          "url": "https://www.youtube.com/watch?v=3qakDsRMAWw",
+          "video_id": "3qakDsRMAWw"
+        },
+        {
+          "title": "I made a music video live with my fans - 'What are you Waiting for' | (dedicated to Anna 🫶)",
+          "artist": "Venjent",
+          "duration": 225.0,
+          "url": "https://www.youtube.com/watch?v=UKYLHdFH51U",
+          "video_id": "UKYLHdFH51U"
+        },
+        {
+          "title": "Me & You",
+          "artist": "Friction",
+          "duration": 161.0,
+          "url": "https://www.youtube.com/watch?v=hlk4da_xX9w",
+          "video_id": "hlk4da_xX9w"
+        },
+        {
+          "title": "Unlike Pluto - Falling Behind",
+          "artist": "Unlike Pluto",
+          "duration": 181.0,
+          "url": "https://www.youtube.com/watch?v=VWao5KNUhdo",
+          "video_id": "VWao5KNUhdo"
+        },
+        {
+          "title": "The Fall",
+          "artist": "Jfarrari",
+          "duration": 244.0,
+          "url": "https://www.youtube.com/watch?v=163NEUx8-Uo",
+          "video_id": "163NEUx8-Uo"
+        },
+        {
+          "title": "Yearn for Me",
+          "artist": "Misery Mile",
+          "duration": 158.0,
+          "url": "https://www.youtube.com/watch?v=93MGmQ-4f4o",
+          "video_id": "93MGmQ-4f4o"
+        },
+        {
+          "title": "Freak",
+          "artist": "Misery Mile",
+          "duration": 256.0,
+          "url": "https://www.youtube.com/watch?v=eDFcWfbD4yg",
+          "video_id": "eDFcWfbD4yg"
+        },
+        {
+          "title": "Falling Behind",
+          "artist": "Unlike Pluto",
+          "duration": 181.0,
+          "url": "https://www.youtube.com/watch?v=YvNYkMrE218",
+          "video_id": "YvNYkMrE218"
+        },
+        {
+          "title": "Sueco - PARTY'S OVER (Official Video)",
+          "artist": "Sueco",
+          "duration": 349.0,
+          "url": "https://www.youtube.com/watch?v=oZEEdVpNDKk",
+          "video_id": "oZEEdVpNDKk"
+        },
+        {
+          "title": "Sueco, blackbear - ENEMY (Official Music Video)",
+          "artist": "Sueco",
+          "duration": 207.0,
+          "url": "https://www.youtube.com/watch?v=58o2cUBdrMU",
+          "video_id": "58o2cUBdrMU"
+        },
+        {
+          "title": "Meet You At The End",
+          "artist": "Major Moment",
+          "duration": 184.0,
+          "url": "https://www.youtube.com/watch?v=xU_J-U0Fwy8",
+          "video_id": "xU_J-U0Fwy8"
+        },
+        {
+          "title": "SYNTHETIC SUN",
+          "artist": "Wolves At The Gate - Topic",
+          "duration": 213.0,
+          "url": "https://www.youtube.com/watch?v=3LQZa50CtEc",
+          "video_id": "3LQZa50CtEc"
+        },
+        {
+          "title": "GHOST",
+          "artist": "Minute After Midnight",
+          "duration": 206.0,
+          "url": "https://www.youtube.com/watch?v=bmycRJAXWdQ",
+          "video_id": "bmycRJAXWdQ"
+        },
+        {
+          "title": "Burn the Sky",
+          "artist": "Casey Edwards",
+          "duration": 344.0,
+          "url": "https://www.youtube.com/watch?v=DGKVt9lS8nk",
+          "video_id": "DGKVt9lS8nk"
+        },
+        {
+          "title": "Like That",
+          "artist": "Cassyette",
+          "duration": 156.0,
+          "url": "https://www.youtube.com/watch?v=BuYzJaPZgpo",
+          "video_id": "BuYzJaPZgpo"
+        },
+        {
+          "title": "Volviéndome Loco",
+          "artist": "Vacíos Cuerpos",
+          "duration": 160.0,
+          "url": "https://www.youtube.com/watch?v=lswUPZUCxPc",
+          "video_id": "lswUPZUCxPc"
+        },
+        {
+          "title": "MASOCHIST",
+          "artist": "Fordo",
+          "duration": 145.0,
+          "url": "https://www.youtube.com/watch?v=RQoZIdjAZSY",
+          "video_id": "RQoZIdjAZSY"
+        },
+        {
+          "title": "Cure",
+          "artist": "WATER - Topic",
+          "duration": 171.0,
+          "url": "https://www.youtube.com/watch?v=MDqyLDqrDG8",
+          "video_id": "MDqyLDqrDG8"
+        },
+        {
+          "title": "MESS",
+          "artist": "SolenceOfficial",
+          "duration": 179.0,
+          "url": "https://www.youtube.com/watch?v=vFzGkWBPI58",
+          "video_id": "vFzGkWBPI58"
+        },
+        {
+          "title": "Artificial",
+          "artist": "UPFALL - Topic",
+          "duration": 180.0,
+          "url": "https://www.youtube.com/watch?v=r94k0RoyrkM",
+          "video_id": "r94k0RoyrkM"
+        },
+        {
+          "title": "Night",
+          "artist": "Unlike Pluto",
+          "duration": 227.0,
+          "url": "https://www.youtube.com/watch?v=5NHIk04VgMo",
+          "video_id": "5NHIk04VgMo"
+        },
+        {
+          "title": "Nefarious",
+          "artist": "MONUMENTS",
+          "duration": 252.0,
+          "url": "https://www.youtube.com/watch?v=-BpsfB-84ps",
+          "video_id": "-BpsfB-84ps"
+        },
+        {
+          "title": "Go Back",
+          "artist": "REMAZE - Topic",
+          "duration": 158.0,
+          "url": "https://www.youtube.com/watch?v=CEHjC_dilgA",
+          "video_id": "CEHjC_dilgA"
+        },
+        {
+          "title": "Know My Name",
+          "artist": "True Damage - Topic",
+          "duration": 213.0,
+          "url": "https://www.youtube.com/watch?v=ON1a7XYDa1E",
+          "video_id": "ON1a7XYDa1E"
+        },
+        {
+          "title": "I Wouldn't Come Back",
+          "artist": "Release - Topic",
+          "duration": 220.0,
+          "url": "https://www.youtube.com/watch?v=jIz3SlcnnCY",
+          "video_id": "jIz3SlcnnCY"
+        },
+        {
+          "title": "JADED",
+          "artist": "moodmixformat",
+          "duration": 227.0,
+          "url": "https://www.youtube.com/watch?v=fxKW4HClBl0",
+          "video_id": "fxKW4HClBl0"
+        },
+        {
+          "title": "Carne Con Nombre Y Apellido",
+          "artist": "The Blue Octavo Band",
+          "duration": 192.0,
+          "url": "https://www.youtube.com/watch?v=zpKmlAKL2e4",
+          "video_id": "zpKmlAKL2e4"
+        },
+        {
+          "title": "Unlike Pluto - Never Shine Again",
+          "artist": "Unlike Pluto",
+          "duration": 174.0,
+          "url": "https://www.youtube.com/watch?v=IFD3i8sgZk0",
+          "video_id": "IFD3i8sgZk0"
+        },
+        {
+          "title": "Higher Ground",
+          "artist": "Enter Shikari",
+          "duration": 207.0,
+          "url": "https://www.youtube.com/watch?v=a6HUJ58mbW0",
+          "video_id": "a6HUJ58mbW0"
+        },
+        {
+          "title": "Blame",
+          "artist": "Unroyal",
+          "duration": 149.0,
+          "url": "https://www.youtube.com/watch?v=dnVGySfpz80",
+          "video_id": "dnVGySfpz80"
+        },
+        {
+          "title": "Dirt",
+          "artist": "Fit For a King",
+          "duration": 214.0,
+          "url": "https://www.youtube.com/watch?v=hYP8Pw907ss",
+          "video_id": "hYP8Pw907ss"
+        },
+        {
+          "title": "Venjent, Middle Milk - Sick of It",
+          "artist": "Venjent",
+          "duration": 270.0,
+          "url": "https://www.youtube.com/watch?v=Q-SxyhK1hnE",
+          "video_id": "Q-SxyhK1hnE"
+        },
+        {
+          "title": "Grave Stomper",
+          "artist": "Skillet",
+          "duration": 231.0,
+          "url": "https://www.youtube.com/watch?v=lpSUVg3YFBA",
+          "video_id": "lpSUVg3YFBA"
+        },
+        {
+          "title": "Dead Company",
+          "artist": "Royal Blood",
+          "duration": 200.0,
+          "url": "https://www.youtube.com/watch?v=HD67F8cWBx4",
+          "video_id": "HD67F8cWBx4"
+        },
+        {
+          "title": "The Best",
+          "artist": "Smash Into Pieces",
+          "duration": 182.0,
+          "url": "https://www.youtube.com/watch?v=VaNhT8fjq4I",
+          "video_id": "VaNhT8fjq4I"
+        },
+        {
+          "title": "Unlike Pluto - This is what my silence means",
+          "artist": "Unlike Pluto",
+          "duration": 197.0,
+          "url": "https://www.youtube.com/watch?v=F1j10-QSpMc",
+          "video_id": "F1j10-QSpMc"
+        },
+        {
+          "title": "Feel For You",
+          "artist": "Andromedik",
+          "duration": 194.0,
+          "url": "https://www.youtube.com/watch?v=0xvLB5YTrL4",
+          "video_id": "0xvLB5YTrL4"
+        },
+        {
+          "title": "Overstayed",
+          "artist": "lolwtfitsjake",
+          "duration": 136.0,
+          "url": "https://www.youtube.com/watch?v=Wuq1Af14reE",
+          "video_id": "Wuq1Af14reE"
+        },
+        {
+          "title": "Нет пути назад",
+          "artist": "AN - Topic",
+          "duration": 152.0,
+          "url": "https://www.youtube.com/watch?v=dDI83wAdd_o",
+          "video_id": "dDI83wAdd_o"
+        },
+        {
+          "title": "Рельсы",
+          "artist": "Где Фантом? / Gde Fantom?",
+          "duration": 152.0,
+          "url": "https://www.youtube.com/watch?v=hIb4T3Jl9dQ",
+          "video_id": "hIb4T3Jl9dQ"
+        },
+        {
+          "title": "Afuera Está Lloviendo",
+          "artist": "Guerra Fría",
+          "duration": 224.0,
+          "url": "https://www.youtube.com/watch?v=I0w-RHp6v9o",
+          "video_id": "I0w-RHp6v9o"
+        },
+        {
+          "title": "Summer Vibes",
+          "artist": "Past Day",
+          "duration": 126.0,
+          "url": "https://www.youtube.com/watch?v=xcljeqNfYwI",
+          "video_id": "xcljeqNfYwI"
+        },
+        {
+          "title": "It Follows",
+          "artist": "Cokasian",
+          "duration": 171.0,
+          "url": "https://www.youtube.com/watch?v=TZE_VRg-9uk",
+          "video_id": "TZE_VRg-9uk"
+        },
+        {
+          "title": "Пепси-Кола",
+          "artist": "PERMSKY KRAY",
+          "duration": 171.0,
+          "url": "https://www.youtube.com/watch?v=hdfexQY3mhg",
+          "video_id": "hdfexQY3mhg"
+        },
+        {
+          "title": "Снова я Курю",
+          "artist": "PERMSKY KRAY",
+          "duration": 148.0,
+          "url": "https://www.youtube.com/watch?v=zyWHP8UEj-Q",
+          "video_id": "zyWHP8UEj-Q"
+        },
+        {
+          "title": "More Than A Feeling",
+          "artist": "James Carter",
+          "duration": 181.0,
+          "url": "https://www.youtube.com/watch?v=Qn6rBCWrMGU",
+          "video_id": "Qn6rBCWrMGU"
+        },
+        {
+          "title": "Crunkz, Mary Jensen - What Do You Really Want?",
+          "artist": "Crunkz",
+          "duration": 198.0,
+          "url": "https://www.youtube.com/watch?v=XRBrp6Ey578",
+          "video_id": "XRBrp6Ey578"
+        },
+        {
+          "title": "Oxytocin",
+          "artist": "Jfarrari",
+          "duration": 190.0,
+          "url": "https://www.youtube.com/watch?v=vFyk4BKby2w",
+          "video_id": "vFyk4BKby2w"
+        },
+        {
+          "title": "Still at the Scene",
+          "artist": "Jfarrari",
+          "duration": 182.0,
+          "url": "https://www.youtube.com/watch?v=p5e6EPckoe0",
+          "video_id": "p5e6EPckoe0"
+        },
+        {
+          "title": "Under My Skin",
+          "artist": "MANSA",
+          "duration": 185.0,
+          "url": "https://www.youtube.com/watch?v=XV6QBzexf7s",
+          "video_id": "XV6QBzexf7s"
+        },
+        {
+          "title": "LIVE IT UP",
+          "artist": "moodmixformat",
+          "duration": 197.0,
+          "url": "https://www.youtube.com/watch?v=kqa9MmcWVmE",
+          "video_id": "kqa9MmcWVmE"
+        },
+        {
+          "title": "Creatures of Habit",
+          "artist": "Jfarrari",
+          "duration": 190.0,
+          "url": "https://www.youtube.com/watch?v=j1oIxgiGCxs",
+          "video_id": "j1oIxgiGCxs"
+        },
+        {
+          "title": "SING",
+          "artist": "coldrain",
+          "duration": 209.0,
+          "url": "https://www.youtube.com/watch?v=BMWQ1zHrucU",
+          "video_id": "BMWQ1zHrucU"
+        },
+        {
+          "title": "echo sonata",
+          "artist": "ERRA",
+          "duration": 269.0,
+          "url": "https://www.youtube.com/watch?v=UcXK_2_wKlc",
+          "video_id": "UcXK_2_wKlc"
+        },
+        {
+          "title": "Eyes Wide Shut",
+          "artist": "PhaseOne",
+          "duration": 216.0,
+          "url": "https://www.youtube.com/watch?v=AM2dX6bP1s0",
+          "video_id": "AM2dX6bP1s0"
+        },
+        {
+          "title": "ii. in the gut of the wolf",
+          "artist": "ERRA",
+          "duration": 211.0,
+          "url": "https://www.youtube.com/watch?v=KjwiHpC3zsQ",
+          "video_id": "KjwiHpC3zsQ"
+        },
+        {
+          "title": "Wandering",
+          "artist": "Sakoya",
+          "duration": 185.0,
+          "url": "https://www.youtube.com/watch?v=EyGjGeyPg94",
+          "video_id": "EyGjGeyPg94"
+        },
+        {
+          "title": "Anomaly",
+          "artist": "I See Stars - Topic",
+          "duration": 199.0,
+          "url": "https://www.youtube.com/watch?v=Cpvd0P9PaeM",
+          "video_id": "Cpvd0P9PaeM"
+        },
+        {
+          "title": "Juneau",
+          "artist": "FLOYA",
+          "duration": 234.0,
+          "url": "https://www.youtube.com/watch?v=Of1jeJja1B8",
+          "video_id": "Of1jeJja1B8"
+        },
+        {
+          "title": "Respawn",
+          "artist": "Kingdom of Giants - Topic",
+          "duration": 219.0,
+          "url": "https://www.youtube.com/watch?v=EXRCdwHLyxk",
+          "video_id": "EXRCdwHLyxk"
+        },
+        {
+          "title": "R3DN1K - Same",
+          "artist": "R3DN1K",
+          "duration": 274.0,
+          "url": "https://www.youtube.com/watch?v=06_u28Yu0To",
+          "video_id": "06_u28Yu0To"
+        },
+        {
+          "title": "coldrain - SAVIOR feat. Kenta Koie from CROSSFAITH / AFTERVOID (Visualiser)",
+          "artist": "coldrain",
+          "duration": 221.0,
+          "url": "https://www.youtube.com/watch?v=MXN5-qkMC9w",
+          "video_id": "MXN5-qkMC9w"
+        },
+        {
+          "title": "For Nothing",
+          "artist": "AVALAN",
+          "duration": 155.0,
+          "url": "https://www.youtube.com/watch?v=gEaDqNvzais",
+          "video_id": "gEaDqNvzais"
+        },
+        {
+          "title": "SHADOWS",
+          "artist": "John Summit",
+          "duration": 203.0,
+          "url": "https://www.youtube.com/watch?v=s92VeOdm5Ec",
+          "video_id": "s92VeOdm5Ec"
+        },
+        {
+          "title": "This is What My Silence Means",
+          "artist": "Unlike Pluto",
+          "duration": 197.0,
+          "url": "https://www.youtube.com/watch?v=Ax88IkH8ePU",
+          "video_id": "Ax88IkH8ePU"
+        },
+        {
+          "title": "Ninth Key- DARK TIME SUNSHINE",
+          "artist": "Ninth Key",
+          "duration": 228.0,
+          "url": "https://www.youtube.com/watch?v=s8oMtypgXOs",
+          "video_id": "s8oMtypgXOs"
+        },
+        {
+          "title": "Refuge",
+          "artist": "Jfarrari",
+          "duration": 153.0,
+          "url": "https://www.youtube.com/watch?v=dWsU8UFcWZw",
+          "video_id": "dWsU8UFcWZw"
+        },
+        {
+          "title": "Have Faith",
+          "artist": "Jfarrari",
+          "duration": 183.0,
+          "url": "https://www.youtube.com/watch?v=QqJoPLQ6yq4",
+          "video_id": "QqJoPLQ6yq4"
+        },
+        {
+          "title": "Stronger",
+          "artist": "Yetti",
+          "duration": 193.0,
+          "url": "https://www.youtube.com/watch?v=rRn73oJa4zo",
+          "video_id": "rRn73oJa4zo"
+        },
+        {
+          "title": "Dead Weight",
+          "artist": "Story Untold",
+          "duration": 189.0,
+          "url": "https://www.youtube.com/watch?v=8DKatggm5XI",
+          "video_id": "8DKatggm5XI"
+        },
+        {
+          "title": "Burnin'",
+          "artist": "Crypto - Topic",
+          "duration": 155.0,
+          "url": "https://www.youtube.com/watch?v=frpOuLk3rTQ",
+          "video_id": "frpOuLk3rTQ"
+        },
+        {
+          "title": "Deeper",
+          "artist": "Kanine",
+          "duration": 213.0,
+          "url": "https://www.youtube.com/watch?v=cSfRU3-cPWY",
+          "video_id": "cSfRU3-cPWY"
+        },
+        {
+          "title": "Tiësto, CLEOPARD2000 and CH4YN - Hard To Be Around (Official Visualizer)",
+          "artist": "Tiësto",
+          "duration": 177.0,
+          "url": "https://www.youtube.com/watch?v=RTSPDhpNJkM",
+          "video_id": "RTSPDhpNJkM"
+        },
+        {
+          "title": "Bullet For My Valentine - Social Apocalypse",
+          "artist": "Bullet For My Valentine",
+          "duration": 213.0,
+          "url": "https://www.youtube.com/watch?v=8Dg6w1d9Klo",
+          "video_id": "8Dg6w1d9Klo"
+        },
+        {
+          "title": "Deeper",
+          "artist": "Kanine",
+          "duration": 213.0,
+          "url": "https://www.youtube.com/watch?v=r-T4gyZZtsM",
+          "video_id": "r-T4gyZZtsM"
+        },
+        {
+          "title": "Come Back To Me",
+          "artist": "SLVMLORD",
+          "duration": 156.0,
+          "url": "https://www.youtube.com/watch?v=HCuuJBEDwn4",
+          "video_id": "HCuuJBEDwn4"
+        },
+        {
+          "title": "Долго и Счастливо II",
+          "artist": "Norma Tale",
+          "duration": 183.0,
+          "url": "https://www.youtube.com/watch?v=ytD0D3SeKMQ",
+          "video_id": "ytD0D3SeKMQ"
+        },
+        {
+          "title": "Permanente Proeza",
+          "artist": "POSTACTO",
+          "duration": 116.0,
+          "url": "https://www.youtube.com/watch?v=rofcfGVlkE4",
+          "video_id": "rofcfGVlkE4"
+        },
+        {
+          "title": "Endeavors",
+          "artist": "lolwtfitsjake",
+          "duration": 123.0,
+          "url": "https://www.youtube.com/watch?v=QRtwwKkI148",
+          "video_id": "QRtwwKkI148"
+        },
+        {
+          "title": "Snakes & Ladders",
+          "artist": "KUURO - Topic",
+          "duration": 183.0,
+          "url": "https://www.youtube.com/watch?v=k8zrlN14J1A",
+          "video_id": "k8zrlN14J1A"
+        },
+        {
+          "title": "NEMESIS",
+          "artist": "In Waves",
+          "duration": 156.0,
+          "url": "https://www.youtube.com/watch?v=OaICo9farvk",
+          "video_id": "OaICo9farvk"
+        },
+        {
+          "title": "Malas Lenguas",
+          "artist": "Rose se fue - Topic",
+          "duration": 197.0,
+          "url": "https://www.youtube.com/watch?v=Q79BUqz0R9I",
+          "video_id": "Q79BUqz0R9I"
+        },
+        {
+          "title": "Me Embriago",
+          "artist": "Rose se fue - Topic",
+          "duration": 224.0,
+          "url": "https://www.youtube.com/watch?v=IUU9ehRzBBo",
+          "video_id": "IUU9ehRzBBo"
+        },
+        {
+          "title": "Только мы (Geoffrey Day Remix)",
+          "artist": "GeoffPlaysGuitar",
+          "duration": 259.0,
+          "url": "https://www.youtube.com/watch?v=7bFipmL2sXk",
+          "video_id": "7bFipmL2sXk"
+        },
+        {
+          "title": "Trigger Sequence",
+          "artist": "TANTRON - Topic",
+          "duration": 169.0,
+          "url": "https://www.youtube.com/watch?v=r2UAoHQN0NI",
+          "video_id": "r2UAoHQN0NI"
+        },
+        {
+          "title": "SCARED TO BREAK AGAIN",
+          "artist": "BLOODRAGE - Topic",
+          "duration": 305.0,
+          "url": "https://www.youtube.com/watch?v=u6NOhdN7Flo",
+          "video_id": "u6NOhdN7Flo"
+        },
         {
           "title": "Temptation",
           "artist": "Imminence",
@@ -43,7 +1170,7 @@
           "video_id": "NPItXY41D24"
         },
         {
-          "title": "TRUST MYSELF (with WesGhost)",
+          "title": "TRUST MYSELF",
           "artist": "Sueco",
           "duration": 190.0,
           "url": "https://www.youtube.com/watch?v=6cwtJ6ZStxw",
@@ -65,7 +1192,7 @@
         },
         {
           "title": "Just Be Honest",
-          "artist": "saosin",
+          "artist": "Saosin - Topic",
           "duration": 204.0,
           "url": "https://www.youtube.com/watch?v=K_JE3hcI84Q",
           "video_id": "K_JE3hcI84Q"
@@ -254,7 +1381,7 @@
         },
         {
           "title": "Ты не верь слезам",
-          "artist": "Chernikovskaya Hata - Topic",
+          "artist": "CHERNIKOVSKAYA HATA",
           "duration": 200.0,
           "url": "https://www.youtube.com/watch?v=1M_k7b1cAxM",
           "video_id": "1M_k7b1cAxM"
@@ -457,7 +1584,7 @@
         },
         {
           "title": "High Like The Sky",
-          "artist": "Killen. - Topic",
+          "artist": "Killen.",
           "duration": 183.0,
           "url": "https://www.youtube.com/watch?v=wZv2ikr66KQ",
           "video_id": "wZv2ikr66KQ"
@@ -694,7 +1821,7 @@
           "video_id": "YGKiqWYGBBk"
         },
         {
-          "title": "ARE YOU ENTERTAINED? (with Jeris Johnson)",
+          "title": "ARE YOU ENTERTAINED?",
           "artist": "Sueco",
           "duration": 150.0,
           "url": "https://www.youtube.com/watch?v=WskLlJMdoOs",
@@ -729,7 +1856,7 @@
           "video_id": "TxYOhjXzyKs"
         },
         {
-          "title": "ENEMY (with blackbear)",
+          "title": "ENEMY",
           "artist": "Sueco",
           "duration": 190.0,
           "url": "https://www.youtube.com/watch?v=VxBAlARXkk0",
@@ -750,7 +1877,7 @@
           "video_id": "-Eebp7MWvyY"
         },
         {
-          "title": "GOING UNDER (with Paledusk)",
+          "title": "GOING UNDER",
           "artist": "Sueco",
           "duration": 190.0,
           "url": "https://www.youtube.com/watch?v=gaq1zQT3GCg",
@@ -862,7 +1989,7 @@
           "video_id": "gMrlsgx_Gzc"
         },
         {
-          "title": "ARE YOU ENTERTAINED? (with Jeris Johnson)",
+          "title": "ARE YOU ENTERTAINED?",
           "artist": "Sueco",
           "duration": 150.0,
           "url": "https://www.youtube.com/watch?v=WskLlJMdoOs",
@@ -1094,7 +2221,7 @@
         },
         {
           "title": "Apex Dominion",
-          "artist": "The Score",
+          "artist": "Score - Topic",
           "duration": 90.0,
           "url": "https://www.youtube.com/watch?v=MhZAFSTAtrw",
           "video_id": "MhZAFSTAtrw"
@@ -1780,7 +2907,7 @@
         },
         {
           "title": "Heart On The Line (Extended Mix)",
-          "artist": "WazToo - Topic",
+          "artist": "Waztoo - Topic",
           "duration": 229.0,
           "url": "https://www.youtube.com/watch?v=rHNZky7xfOY",
           "video_id": "rHNZky7xfOY"
@@ -1801,7 +2928,7 @@
         },
         {
           "title": "Снова (Speed Up)",
-          "artist": "Беспокойник - Topic",
+          "artist": "BESPOKOINIK - Topic",
           "duration": 128.0,
           "url": "https://www.youtube.com/watch?v=IuxmaEjLzFo",
           "video_id": "IuxmaEjLzFo"
@@ -1969,7 +3096,7 @@
         },
         {
           "title": "Без конкретики",
-          "artist": "Беспокойник - Topic",
+          "artist": "BESPOKOINIK - Topic",
           "duration": 187.0,
           "url": "https://www.youtube.com/watch?v=3JCjJbifUW4",
           "video_id": "3JCjJbifUW4"
@@ -2305,14 +3432,14 @@
         },
         {
           "title": "Холодные стены",
-          "artist": "Sizor - Topic",
+          "artist": "SIZOR",
           "duration": 201.0,
           "url": "https://www.youtube.com/watch?v=MluMHeW_VQ4",
           "video_id": "MluMHeW_VQ4"
         },
         {
           "title": "Почему все снова",
-          "artist": "Sizor - Topic",
+          "artist": "SIZOR",
           "duration": 190.0,
           "url": "https://www.youtube.com/watch?v=VyvHDdk7DXA",
           "video_id": "VyvHDdk7DXA"
@@ -2382,7 +3509,7 @@
         },
         {
           "title": "Rookie",
-          "artist": "BoySetsFire - Topic",
+          "artist": "Boysetsfire - Topic",
           "duration": 254.0,
           "url": "https://www.youtube.com/watch?v=6JOPR1QSGuE",
           "video_id": "6JOPR1QSGuE"
@@ -2444,14 +3571,14 @@
           "video_id": "h4QGc06KnBE"
         }
       ],
-      "track_count": 348,
-      "added_at": "2026-09-26T19:13:25",
-      "last_accessed": "2026-09-26T19:23:02"
+      "track_count": 509,
+      "added_at": "2026-11-25T22:43:38",
+      "last_accessed": "2026-11-25T23:05:41"
     },
     {
-      "id": "319148b36d9f",
+      "id": "bf97ec622a0f",
       "platform": "youtube",
-      "name": "0 - YT 2026-1",
+      "name": "2026-1 YT",
       "uploader": "Matías Ignacio Ramírez Benavides",
       "url": "https://music.youtube.com/playlist?list=PLJCkad8TrnTA4-gFlHej2kmsGh2RwXrM_",
       "tracks": [
@@ -2940,7 +4067,7 @@
         },
         {
           "title": "Closer",
-          "artist": "Maromaro - Topic",
+          "artist": "MaroMaro - Topic",
           "duration": 230.0,
           "url": "https://www.youtube.com/watch?v=GDxQ4zQunqc",
           "video_id": "GDxQ4zQunqc"
@@ -3507,7 +4634,7 @@
         },
         {
           "title": "Forget U",
-          "artist": "Release - Topic",
+          "artist": "SLESS",
           "duration": 206.0,
           "url": "https://www.youtube.com/watch?v=rKdlDBibaHA",
           "video_id": "rKdlDBibaHA"
@@ -4725,7 +5852,7 @@
         },
         {
           "title": "Spider Beat",
-          "artist": "TeddyLoid (Altervoice) - Topic",
+          "artist": "TeddyLoid",
           "duration": 177.0,
           "url": "https://www.youtube.com/watch?v=jwqtkW9Ivpg",
           "video_id": "jwqtkW9Ivpg"
@@ -6062,7 +7189,7 @@
         },
         {
           "title": "Нажми на кнопку",
-          "artist": "Chernikovskaya Hata - Topic",
+          "artist": "CHERNIKOVSKAYA HATA",
           "duration": 239.0,
           "url": "https://www.youtube.com/watch?v=Ic5YEw_QzGs",
           "video_id": "Ic5YEw_QzGs"
@@ -6083,16 +7210,58 @@
         }
       ],
       "track_count": 518,
-      "added_at": "2026-09-26T19:13:30",
-      "last_accessed": "2026-09-26T21:29:53"
+      "added_at": "2026-11-25T22:43:41",
+      "last_accessed": "2026-11-25T22:49:25"
     },
     {
-      "id": "7449f6d11a8c",
+      "id": "859c58570c7b",
       "platform": "youtube",
       "name": "0 - EPICAS_YTM",
       "uploader": "Matías Ignacio Ramírez Benavides",
       "url": "https://music.youtube.com/playlist?list=PLJCkad8TrnTBGLnhPatVVv_j2wrqvQ2r-",
       "tracks": [
+        {
+          "title": "Take Off",
+          "artist": "STRLGHT",
+          "duration": 251.0,
+          "url": "https://www.youtube.com/watch?v=JoEBho42oS8",
+          "video_id": "JoEBho42oS8"
+        },
+        {
+          "title": "Self Aware",
+          "artist": "Temper City",
+          "duration": 181.0,
+          "url": "https://www.youtube.com/watch?v=R-hYM3BqTbA",
+          "video_id": "R-hYM3BqTbA"
+        },
+        {
+          "title": "Golden Chain",
+          "artist": "8 Graves",
+          "duration": 218.0,
+          "url": "https://www.youtube.com/watch?v=DuGcWeTtPN8",
+          "video_id": "DuGcWeTtPN8"
+        },
+        {
+          "title": "Tightrope (Paper Idol Remix)",
+          "artist": "Paper Idol",
+          "duration": 210.0,
+          "url": "https://www.youtube.com/watch?v=33oiITnubps",
+          "video_id": "33oiITnubps"
+        },
+        {
+          "title": "Enjoy the Silence",
+          "artist": "Depeche Mode",
+          "duration": 373.0,
+          "url": "https://www.youtube.com/watch?v=Vd_nkokQwnQ",
+          "video_id": "Vd_nkokQwnQ"
+        },
+        {
+          "title": "Walking In The Dark",
+          "artist": "The Listros",
+          "duration": 186.0,
+          "url": "https://www.youtube.com/watch?v=6jgQWVu_6wY",
+          "video_id": "6jgQWVu_6wY"
+        },
         {
           "title": "Butterfly Effect (VIP)",
           "artist": "KovenUKMusic",
@@ -6200,14 +7369,14 @@
         },
         {
           "title": "Снова",
-          "artist": "Беспокойник - Topic",
+          "artist": "BESPOKOINIK - Topic",
           "duration": 169.0,
           "url": "https://www.youtube.com/watch?v=vKSECjR2EYE",
           "video_id": "vKSECjR2EYE"
         },
         {
           "title": "Без конкретики",
-          "artist": "Беспокойник - Topic",
+          "artist": "BESPOKOINIK - Topic",
           "duration": 187.0,
           "url": "https://www.youtube.com/watch?v=3JCjJbifUW4",
           "video_id": "3JCjJbifUW4"
@@ -6256,7 +7425,7 @@
         },
         {
           "title": "Prekrasnoe Dalyoko",
-          "artist": "PARTICLES - Topic",
+          "artist": "particles - Topic",
           "duration": 121.0,
           "url": "https://www.youtube.com/watch?v=03goVOwtLr0",
           "video_id": "03goVOwtLr0"
@@ -6949,7 +8118,7 @@
         },
         {
           "title": "Us Against The World (Protostar Remix)",
-          "artist": "Darren Styles",
+          "artist": "Release - Topic",
           "duration": 297.0,
           "url": "https://www.youtube.com/watch?v=H35ZUQMnou8",
           "video_id": "H35ZUQMnou8"
@@ -7383,7 +8552,7 @@
         },
         {
           "title": "Falling Down",
-          "artist": "Release - Topic",
+          "artist": "Kindrid - Topic",
           "duration": 396.0,
           "url": "https://www.youtube.com/watch?v=scWtg5vaUTM",
           "video_id": "scWtg5vaUTM"
@@ -7536,12 +8705,12 @@
           "video_id": "_9LAaj0tb_o"
         }
       ],
-      "track_count": 206,
-      "added_at": "2026-09-26T19:13:32",
-      "last_accessed": "2026-09-26T19:15:06"
+      "track_count": 212,
+      "added_at": "2026-11-25T22:43:43",
+      "last_accessed": "2026-11-25T23:10:59"
     },
     {
-      "id": "e3a8a5cc75ad",
+      "id": "c7f1f18849bb",
       "platform": "youtube",
       "name": "0 - En Bucle_YTM",
       "uploader": "Matías Ignacio Ramírez Benavides",
@@ -7689,7 +8858,7 @@
         },
         {
           "title": "Ghost Of You",
-          "artist": "BUTTER - Topic",
+          "artist": "butter - Topic",
           "duration": 157.0,
           "url": "https://www.youtube.com/watch?v=ezJZq0BztIU",
           "video_id": "ezJZq0BztIU"
@@ -8039,7 +9208,7 @@
         },
         {
           "title": "Over & Over (ASOT 1286)",
-          "artist": "Bryan Kearney - Topic",
+          "artist": "Bryan Kearney",
           "duration": 138.0,
           "url": "https://www.youtube.com/watch?v=Zqp_p4r9VzY",
           "video_id": "Zqp_p4r9VzY"
@@ -8134,14 +9303,28 @@
           "duration": 160.0,
           "url": "https://www.youtube.com/watch?v=76VWvYjkPzo",
           "video_id": "76VWvYjkPzo"
+        },
+        {
+          "title": "Will I Be Alright (feat. Martin Jasper)",
+          "artist": "Timmy Trumpet",
+          "duration": 219.0,
+          "url": "https://www.youtube.com/watch?v=Edhi2BqEpUc",
+          "video_id": "Edhi2BqEpUc"
+        },
+        {
+          "title": "Afraid Of The Dark",
+          "artist": "Motionless In White",
+          "duration": 279.0,
+          "url": "https://www.youtube.com/watch?v=aQU4ozV1hC4",
+          "video_id": "aQU4ozV1hC4"
         }
       ],
-      "track_count": 84,
-      "added_at": "2026-09-26T19:13:33",
-      "last_accessed": "2026-09-26T19:15:08"
+      "track_count": 86,
+      "added_at": "2026-11-25T22:43:45",
+      "last_accessed": "2026-11-25T23:10:51"
     },
     {
-      "id": "d81ef0e5d57a",
+      "id": "74aae560bce1",
       "platform": "youtube",
       "name": "2026-2 Spotify",
       "uploader": "Matías Ignacio Ramírez Benavides",
@@ -8156,11 +9339,11 @@
         }
       ],
       "track_count": 1,
-      "added_at": "2026-09-26T19:13:34",
-      "last_accessed": "2026-09-26T19:15:08"
+      "added_at": "2026-11-25T22:43:46",
+      "last_accessed": "2026-11-25T22:49:24"
     },
     {
-      "id": "95477d8a13ad",
+      "id": "16cb1b40e275",
       "platform": "youtube",
       "name": "2025-1",
       "uploader": "Matías Ignacio Ramírez Benavides",
@@ -8273,7 +9456,7 @@
         },
         {
           "title": "UN-APEX",
-          "artist": "TK from Ling tosite sigure - Topic",
+          "artist": "凛として時雨 / TK",
           "duration": 264.0,
           "url": "https://www.youtube.com/watch?v=sIix5L5rmGQ",
           "video_id": "sIix5L5rmGQ"
@@ -8812,7 +9995,7 @@
         },
         {
           "title": "Ghost Of You",
-          "artist": "BUTTER - Topic",
+          "artist": "butter - Topic",
           "duration": 157.0,
           "url": "https://www.youtube.com/watch?v=nRssYiCLtgc",
           "video_id": "nRssYiCLtgc"
@@ -9554,7 +10737,7 @@
         },
         {
           "title": "Feronia (feat. Danyka Nadeau)",
-          "artist": "Astronaut, Barely Alive - Topic",
+          "artist": "Astronaut - Topic",
           "duration": 269.0,
           "url": "https://www.youtube.com/watch?v=AVqGvIswtbw",
           "video_id": "AVqGvIswtbw"
@@ -9568,7 +10751,7 @@
         },
         {
           "title": "Arise",
-          "artist": "Release - Topic",
+          "artist": "Blastoyz",
           "duration": 230.0,
           "url": "https://www.youtube.com/watch?v=YjYCegCGFe8",
           "video_id": "YjYCegCGFe8"
@@ -9757,11 +10940,11 @@
         }
       ],
       "track_count": 227,
-      "added_at": "2026-09-26T19:13:36",
-      "last_accessed": "2026-09-26T19:15:10"
+      "added_at": "2026-11-25T22:43:48",
+      "last_accessed": "2026-11-25T22:49:24"
     },
     {
-      "id": "d43ae030648b",
+      "id": "8af00edaaebe",
       "platform": "youtube",
       "name": "2025 - 2",
       "uploader": "Matías Ignacio Ramírez Benavides",
@@ -9888,7 +11071,7 @@
         },
         {
           "title": "Свет",
-          "artist": "Образ - Topic",
+          "artist": "ОБРАЗ - Topic",
           "duration": 184.0,
           "url": "https://www.youtube.com/watch?v=2RKJklOXCFM",
           "video_id": "2RKJklOXCFM"
@@ -9922,7 +11105,7 @@
           "video_id": "6j8rJLaBcPQ"
         },
         {
-          "title": "Far Horizons (lofi Version)",
+          "title": "Far Horizons (lofi version)",
           "artist": "bits & hits",
           "duration": 192.0,
           "url": "https://www.youtube.com/watch?v=gumt1Fj1Sp8",
@@ -10602,11 +11785,11 @@
         }
       ],
       "track_count": 119,
-      "added_at": "2026-09-26T19:13:38",
-      "last_accessed": "2026-09-26T19:15:12"
+      "added_at": "2026-11-25T22:43:50",
+      "last_accessed": "2026-11-25T22:49:24"
     },
     {
-      "id": "4fde8252ca23",
+      "id": "4c46e7d463be",
       "platform": "youtube",
       "name": "2024-2",
       "uploader": "Matías Ignacio Ramírez Benavides",
@@ -10656,7 +11839,7 @@
         },
         {
           "title": "U & Me",
-          "artist": "Alohaii - Topic",
+          "artist": "Alohaii",
           "duration": 186.0,
           "url": "https://www.youtube.com/watch?v=lBECv5IDEuQ",
           "video_id": "lBECv5IDEuQ"
@@ -10978,7 +12161,7 @@
         },
         {
           "title": "More",
-          "artist": "Asketa - Topic",
+          "artist": "Asketa & Natan Chaim - Topic",
           "duration": 150.0,
           "url": "https://www.youtube.com/watch?v=Y78Zf3YLXB8",
           "video_id": "Y78Zf3YLXB8"
@@ -11363,7 +12546,7 @@
         },
         {
           "title": "Outer Space (feat. She Is Jules)",
-          "artist": "Uplink - Topic",
+          "artist": "Uplink & Cajama - Topic",
           "duration": 164.0,
           "url": "https://www.youtube.com/watch?v=GDZROrUw07A",
           "video_id": "GDZROrUw07A"
@@ -11377,7 +12560,7 @@
         },
         {
           "title": "Quantum",
-          "artist": "Astronaut, Barely Alive - Topic",
+          "artist": "Astronaut - Topic",
           "duration": 216.0,
           "url": "https://www.youtube.com/watch?v=ng7ASQE0e5k",
           "video_id": "ng7ASQE0e5k"
@@ -11510,7 +12693,7 @@
         },
         {
           "title": "Summer Ashes (VIP Remix)",
-          "artist": "Kevin Drew - Topic",
+          "artist": "KDrew",
           "duration": 292.0,
           "url": "https://www.youtube.com/watch?v=_rMz0LKPOjc",
           "video_id": "_rMz0LKPOjc"
@@ -11685,7 +12868,7 @@
         },
         {
           "title": "Counting on You",
-          "artist": "Ethen - Topic",
+          "artist": "ETHEN - Topic",
           "duration": 212.0,
           "url": "https://www.youtube.com/watch?v=VR7eJzEEeag",
           "video_id": "VR7eJzEEeag"
@@ -11916,7 +13099,7 @@
         },
         {
           "title": "Gasoline",
-          "artist": "NO SIGNE - Topic",
+          "artist": "NØ SIGNE - Topic",
           "duration": 179.0,
           "url": "https://www.youtube.com/watch?v=tCGIGN3_P4A",
           "video_id": "tCGIGN3_P4A"
@@ -12147,7 +13330,7 @@
         },
         {
           "title": "Dynamite (Haus of Panda Remix)",
-          "artist": "GISHIN",
+          "artist": "Release - Topic",
           "duration": 182.0,
           "url": "https://www.youtube.com/watch?v=lmqo33nUxlY",
           "video_id": "lmqo33nUxlY"
@@ -12350,11 +13533,11 @@
         }
       ],
       "track_count": 248,
-      "added_at": "2026-09-26T19:13:40",
-      "last_accessed": "2026-09-26T19:15:14"
+      "added_at": "2026-11-25T22:43:52",
+      "last_accessed": "2026-11-25T22:49:24"
     },
     {
-      "id": "eb62837154bb",
+      "id": "2007cc9ce6ed",
       "platform": "youtube",
       "name": "2024-1",
       "uploader": "Matías Ignacio Ramírez Benavides",
@@ -12467,7 +13650,7 @@
         },
         {
           "title": "Save My Life",
-          "artist": "Highlnd - Topic",
+          "artist": "nøll - Topic",
           "duration": 249.0,
           "url": "https://www.youtube.com/watch?v=UrHxrZsPmMg",
           "video_id": "UrHxrZsPmMg"
@@ -13132,7 +14315,7 @@
         },
         {
           "title": "GIMME DAT",
-          "artist": "Release - Topic",
+          "artist": "TeddyLoid",
           "duration": 187.0,
           "url": "https://www.youtube.com/watch?v=ch3Srl1ujZY",
           "video_id": "ch3Srl1ujZY"
@@ -13153,7 +14336,7 @@
         },
         {
           "title": "Sweet",
-          "artist": "I.Y.F.F.E. - Topic",
+          "artist": "IYFFE - Topic",
           "duration": 338.0,
           "url": "https://www.youtube.com/watch?v=67Gdpy_7YvM",
           "video_id": "67Gdpy_7YvM"
@@ -13188,7 +14371,7 @@
         },
         {
           "title": "Rain (Raise Spirit Remix)",
-          "artist": "Astronaut, Barely Alive - Topic",
+          "artist": "Astronaut - Topic",
           "duration": 298.0,
           "url": "https://www.youtube.com/watch?v=_Ko0YhYQSLw",
           "video_id": "_Ko0YhYQSLw"
@@ -13475,7 +14658,7 @@
         },
         {
           "title": "Alone",
-          "artist": "Asketa - Topic",
+          "artist": "Asketa & Natan Chaim - Topic",
           "duration": 233.0,
           "url": "https://www.youtube.com/watch?v=dHFxHcJSqug",
           "video_id": "dHFxHcJSqug"
@@ -14119,7 +15302,7 @@
         },
         {
           "title": "Freefall",
-          "artist": "Wosai - Topic",
+          "artist": "Vosai - Topic",
           "duration": 160.0,
           "url": "https://www.youtube.com/watch?v=8Nf1RH45ssY",
           "video_id": "8Nf1RH45ssY"
@@ -14252,11 +15435,11 @@
         }
       ],
       "track_count": 270,
-      "added_at": "2026-09-26T19:13:43",
-      "last_accessed": "2026-09-26T19:15:18"
+      "added_at": "2026-11-25T22:43:55",
+      "last_accessed": "2026-11-25T22:49:24"
     },
     {
-      "id": "88d81d3cb4cf",
+      "id": "530feabff8d5",
       "platform": "youtube",
       "name": "2023-2",
       "uploader": "Matías Ignacio Ramírez Benavides",
@@ -14418,7 +15601,7 @@
         },
         {
           "title": "wreckage",
-          "artist": "JÖST - Topic",
+          "artist": "JÖST",
           "duration": 132.0,
           "url": "https://www.youtube.com/watch?v=tgX22jdYzEw",
           "video_id": "tgX22jdYzEw"
@@ -14978,7 +16161,7 @@
         },
         {
           "title": "Hyperion",
-          "artist": "Maozon - Topic",
+          "artist": "Maozon",
           "duration": 164.0,
           "url": "https://www.youtube.com/watch?v=e_fnHwk_GHM",
           "video_id": "e_fnHwk_GHM"
@@ -14999,7 +16182,7 @@
         },
         {
           "title": "Nothing Left",
-          "artist": "JADE KEY - Topic",
+          "artist": "Jade Key - Topic",
           "duration": 177.0,
           "url": "https://www.youtube.com/watch?v=eag3Luh1FVY",
           "video_id": "eag3Luh1FVY"
@@ -15048,7 +16231,7 @@
         },
         {
           "title": "Crossed The Line",
-          "artist": "Wosai - Topic",
+          "artist": "Vosai - Topic",
           "duration": 148.0,
           "url": "https://www.youtube.com/watch?v=W7rFmua3bt4",
           "video_id": "W7rFmua3bt4"
@@ -15069,7 +16252,7 @@
         },
         {
           "title": "Bring Me Down",
-          "artist": "B3LLA - Topic",
+          "artist": "B3LLA x xChenda - Topic",
           "duration": 205.0,
           "url": "https://www.youtube.com/watch?v=qT1yHzYbBIQ",
           "video_id": "qT1yHzYbBIQ"
@@ -15391,7 +16574,7 @@
         },
         {
           "title": "\"Moonlight\" Sonata 3rd Movt.",
-          "artist": "Cranky - Topic",
+          "artist": "CRANKY - Topic",
           "duration": 120.0,
           "url": "https://www.youtube.com/watch?v=yNP3TXcV9xo",
           "video_id": "yNP3TXcV9xo"
@@ -15979,7 +17162,7 @@
         },
         {
           "title": "Chemical Love (Sax Version)",
-          "artist": "Poylow",
+          "artist": "Release - Topic",
           "duration": 148.0,
           "url": "https://www.youtube.com/watch?v=7GpCasBFkEc",
           "video_id": "7GpCasBFkEc"
@@ -16007,7 +17190,7 @@
         },
         {
           "title": "IRL",
-          "artist": "BEAUZ",
+          "artist": "Release - Topic",
           "duration": 182.0,
           "url": "https://www.youtube.com/watch?v=zxMo2VzRQz4",
           "video_id": "zxMo2VzRQz4"
@@ -16385,11 +17568,11 @@
         }
       ],
       "track_count": 303,
-      "added_at": "2026-09-26T19:13:45",
-      "last_accessed": "2026-09-26T19:15:20"
+      "added_at": "2026-11-25T22:43:57",
+      "last_accessed": "2026-11-25T22:49:24"
     },
     {
-      "id": "e5eac9cea3e0",
+      "id": "3a4a8b59c3c2",
       "platform": "youtube",
       "name": "2023-1",
       "uploader": "Matías Ignacio Ramírez Benavides",
@@ -16425,7 +17608,7 @@
         },
         {
           "title": "Cores & Shells",
-          "artist": "Oneeva - Topic",
+          "artist": "ONEEVA - Topic",
           "duration": 273.0,
           "url": "https://www.youtube.com/watch?v=a3E4Ou45zPw",
           "video_id": "a3E4Ou45zPw"
@@ -16579,7 +17762,7 @@
         },
         {
           "title": "Bem-vindos à Society 2.0 (Viemos para ficar)",
-          "artist": "Release - Topic",
+          "artist": "Derek Duke - Topic",
           "duration": 292.0,
           "url": "https://www.youtube.com/watch?v=59rmx8NThpQ",
           "video_id": "59rmx8NThpQ"
@@ -16761,7 +17944,7 @@
         },
         {
           "title": "Pipe Dream",
-          "artist": "DVRK - Topic",
+          "artist": "Dvrk - Topic",
           "duration": 189.0,
           "url": "https://www.youtube.com/watch?v=I8LupCUDPxI",
           "video_id": "I8LupCUDPxI"
@@ -16810,7 +17993,7 @@
         },
         {
           "title": "Bass Up",
-          "artist": "GEO - Topic",
+          "artist": "Geo - Topic",
           "duration": 247.0,
           "url": "https://www.youtube.com/watch?v=EbOE_Z4HYW8",
           "video_id": "EbOE_Z4HYW8"
@@ -16859,7 +18042,7 @@
         },
         {
           "title": "The Ballad",
-          "artist": "Goja - Topic",
+          "artist": "Dj Goja",
           "duration": 226.0,
           "url": "https://www.youtube.com/watch?v=r6aaADPL1t8",
           "video_id": "r6aaADPL1t8"
@@ -17279,7 +18462,7 @@
         },
         {
           "title": "Lilium",
-          "artist": "MEWONE! - Topic",
+          "artist": "Mewone! - Topic",
           "duration": 249.0,
           "url": "https://www.youtube.com/watch?v=i6yHZKzevgo",
           "video_id": "i6yHZKzevgo"
@@ -17419,7 +18602,7 @@
         },
         {
           "title": "BIG GIRLS (Karma Fields Remix Edit)",
-          "artist": "Pricie - Topic",
+          "artist": "PRICIE - Topic",
           "duration": 201.0,
           "url": "https://www.youtube.com/watch?v=WDZ82Vv8Lb8",
           "video_id": "WDZ82Vv8Lb8"
@@ -17986,7 +19169,7 @@
         },
         {
           "title": "Magnum Bullets",
-          "artist": "Night runner - Topic",
+          "artist": "Night Runner - Topic",
           "duration": 243.0,
           "url": "https://www.youtube.com/watch?v=3ipUBRS75pw",
           "video_id": "3ipUBRS75pw"
@@ -18413,7 +19596,7 @@
         },
         {
           "title": "Dies Irae",
-          "artist": "Rival",
+          "artist": "Laura Brehm",
           "duration": 231.0,
           "url": "https://www.youtube.com/watch?v=X5TxTgOslpI",
           "video_id": "X5TxTgOslpI"
@@ -18840,11 +20023,11 @@
         }
       ],
       "track_count": 349,
-      "added_at": "2026-09-26T19:13:48",
-      "last_accessed": "2026-09-26T19:15:23"
+      "added_at": "2026-11-25T22:44:01",
+      "last_accessed": "2026-11-25T22:49:24"
     },
     {
-      "id": "fbd0f6528ee7",
+      "id": "ddfbace27535",
       "platform": "youtube",
       "name": "2022-2",
       "uploader": "Matías Ignacio Ramírez Benavides",
@@ -19699,7 +20882,7 @@
         },
         {
           "title": "Titanium",
-          "artist": "Mittsies - Topic",
+          "artist": "MatKura - Topic",
           "duration": 208.0,
           "url": "https://www.youtube.com/watch?v=avhpz82cu4w",
           "video_id": "avhpz82cu4w"
@@ -20252,7 +21435,7 @@
         },
         {
           "title": "Space Fractal",
-          "artist": "EX-LYD - Topic",
+          "artist": "EX-LYD",
           "duration": 259.0,
           "url": "https://www.youtube.com/watch?v=D8IqlxU9HMY",
           "video_id": "D8IqlxU9HMY"
@@ -20287,7 +21470,7 @@
         },
         {
           "title": "My City’s On Fire (Tiësto Remix)",
-          "artist": "Jimi Jules - Topic",
+          "artist": "Jimi Jules",
           "duration": 142.0,
           "url": "https://www.youtube.com/watch?v=tpWXxAJCjM4",
           "video_id": "tpWXxAJCjM4"
@@ -20707,7 +21890,7 @@
         },
         {
           "title": "Galetus",
-          "artist": "Ev.Exi - Topic",
+          "artist": "ev.exi",
           "duration": 208.0,
           "url": "https://www.youtube.com/watch?v=BoyH23dHj4Q",
           "video_id": "BoyH23dHj4Q"
@@ -21134,7 +22317,7 @@
         },
         {
           "title": "OUTCAST",
-          "artist": "INHUMAN - Topic",
+          "artist": "Code: Pandorum",
           "duration": 273.0,
           "url": "https://www.youtube.com/watch?v=yd_FX8Hvme4",
           "video_id": "yd_FX8Hvme4"
@@ -21218,11 +22401,11 @@
         }
       ],
       "track_count": 338,
-      "added_at": "2026-09-26T19:13:51",
-      "last_accessed": "2026-09-26T19:15:25"
+      "added_at": "2026-11-25T22:44:04",
+      "last_accessed": "2026-11-25T22:49:23"
     },
     {
-      "id": "521670728b23",
+      "id": "8aecf2471603",
       "platform": "youtube",
       "name": "2022-1",
       "uploader": "Matías Ignacio Ramírez Benavides",
@@ -22287,7 +23470,7 @@
         },
         {
           "title": "Us Against The World (Protostar Remix)",
-          "artist": "Darren Styles",
+          "artist": "Release - Topic",
           "duration": 297.0,
           "url": "https://www.youtube.com/watch?v=H35ZUQMnou8",
           "video_id": "H35ZUQMnou8"
@@ -22413,7 +23596,7 @@
         },
         {
           "title": "War (Teddy Killerz Remix)",
-          "artist": "Astronaut",
+          "artist": "Astronaut - Topic",
           "duration": 308.0,
           "url": "https://www.youtube.com/watch?v=vWLJyJerVmY",
           "video_id": "vWLJyJerVmY"
@@ -22518,11 +23701,11 @@
         }
       ],
       "track_count": 184,
-      "added_at": "2026-09-26T19:13:53",
-      "last_accessed": "2026-09-26T19:15:27"
+      "added_at": "2026-11-25T22:44:06",
+      "last_accessed": "2026-11-25T22:49:23"
     },
     {
-      "id": "4fa6f8a2a9ba",
+      "id": "03eb16495028",
       "platform": "youtube",
       "name": "2021-2",
       "uploader": "Matías Ignacio Ramírez Benavides",
@@ -22712,7 +23895,7 @@
         },
         {
           "title": "Falling Down",
-          "artist": "Release - Topic",
+          "artist": "Kindrid - Topic",
           "duration": 396.0,
           "url": "https://www.youtube.com/watch?v=scWtg5vaUTM",
           "video_id": "scWtg5vaUTM"
@@ -22886,7 +24069,7 @@
           "video_id": "bQj5YPGxtrw"
         },
         {
-          "title": "On & On (Cartoon x HAVSUN x WAYOUT Remix)",
+          "title": "On & On (HAVSUN x WAYOUT Remix)",
           "artist": "CARTOON",
           "duration": 239.0,
           "url": "https://www.youtube.com/watch?v=Eh1kjWYrpZk",
@@ -22922,11 +24105,11 @@
         }
       ],
       "track_count": 56,
-      "added_at": "2026-09-26T19:13:54",
-      "last_accessed": "2026-09-26T19:15:28"
+      "added_at": "2026-11-25T22:44:07",
+      "last_accessed": "2026-11-25T22:49:23"
     },
     {
-      "id": "45824dc81890",
+      "id": "725fe594d227",
       "platform": "youtube",
       "name": "2021-1",
       "uploader": "Matías Ignacio Ramírez Benavides",
@@ -23004,7 +24187,7 @@
         },
         {
           "title": "Miracle",
-          "artist": "uplink - Topic",
+          "artist": "Uplink & Cajama - Topic",
           "duration": 196.0,
           "url": "https://www.youtube.com/watch?v=FfCyAq8Gq20",
           "video_id": "FfCyAq8Gq20"
@@ -23039,7 +24222,7 @@
         },
         {
           "title": "13",
-          "artist": "Astronaut, Barely Alive - Topic",
+          "artist": "Astronaut - Topic",
           "duration": 226.0,
           "url": "https://www.youtube.com/watch?v=pHiKIyho7v4",
           "video_id": "pHiKIyho7v4"
@@ -23459,7 +24642,7 @@
         },
         {
           "title": "GAS GAS GAS (EXTENDED MIX)",
-          "artist": "MANUEL - Topic",
+          "artist": "MANUEL   - Topic",
           "duration": 262.0,
           "url": "https://www.youtube.com/watch?v=-Vfyh5Bknhc",
           "video_id": "-Vfyh5Bknhc"
@@ -23774,7 +24957,7 @@
         },
         {
           "title": "Us Against The World (Protostar Remix)",
-          "artist": "Darren Styles",
+          "artist": "Release - Topic",
           "duration": 297.0,
           "url": "https://www.youtube.com/watch?v=H35ZUQMnou8",
           "video_id": "H35ZUQMnou8"
@@ -23963,7 +25146,7 @@
         },
         {
           "title": "Light",
-          "artist": "LemKuuja - Topic",
+          "artist": "Release - Topic",
           "duration": 218.0,
           "url": "https://www.youtube.com/watch?v=MqE2ZjpCIjk",
           "video_id": "MqE2ZjpCIjk"
@@ -24159,7 +25342,7 @@
         },
         {
           "title": "New World",
-          "artist": "KIRARHY TV",
+          "artist": "KIRA - Topic",
           "duration": 219.0,
           "url": "https://www.youtube.com/watch?v=GM6CzKk4Snw",
           "video_id": "GM6CzKk4Snw"
@@ -24229,7 +25412,7 @@
         },
         {
           "title": "New Sensation (Jay Eskar & Andrew A Remix)",
-          "artist": "Inau - Topic",
+          "artist": "INAU - Topic",
           "duration": 174.0,
           "url": "https://www.youtube.com/watch?v=EtKK-kVBI0U",
           "video_id": "EtKK-kVBI0U"
@@ -24502,11 +25685,11 @@
         }
       ],
       "track_count": 224,
-      "added_at": "2026-09-26T19:13:57",
-      "last_accessed": "2026-09-26T19:15:30"
+      "added_at": "2026-11-25T22:44:10",
+      "last_accessed": "2026-11-25T22:49:23"
     },
     {
-      "id": "ff01e0f74637",
+      "id": "6187f06efa47",
       "platform": "youtube",
       "name": "2020",
       "uploader": "Matías Ignacio Ramírez Benavides",
@@ -24927,7 +26110,7 @@
         },
         {
           "title": "Let's Do This",
-          "artist": "Danell Arma",
+          "artist": "Release - Topic",
           "duration": 211.0,
           "url": "https://www.youtube.com/watch?v=9FBiG7R93vU",
           "video_id": "9FBiG7R93vU"
@@ -25095,11 +26278,11 @@
         }
       ],
       "track_count": 83,
-      "added_at": "2026-09-26T19:13:58",
-      "last_accessed": "2026-09-26T19:15:32"
+      "added_at": "2026-11-25T22:44:11",
+      "last_accessed": "2026-11-25T22:49:23"
     },
     {
-      "id": "582236199d98",
+      "id": "5b935470d687",
       "platform": "youtube",
       "name": "1 -EPICAS - Spotify",
       "uploader": "Matías Ignacio Ramírez Benavides",
@@ -25233,7 +26416,7 @@
         },
         {
           "title": "Falling Down",
-          "artist": "Release - Topic",
+          "artist": "Kindrid - Topic",
           "duration": 396.0,
           "url": "https://www.youtube.com/watch?v=scWtg5vaUTM",
           "video_id": "scWtg5vaUTM"
@@ -25779,7 +26962,7 @@
         },
         {
           "title": "Us Against The World (Protostar Remix)",
-          "artist": "Darren Styles",
+          "artist": "Release - Topic",
           "duration": 297.0,
           "url": "https://www.youtube.com/watch?v=H35ZUQMnou8",
           "video_id": "H35ZUQMnou8"
@@ -26661,7 +27844,7 @@
         },
         {
           "title": "The Ballad",
-          "artist": "Goja - Topic",
+          "artist": "Dj Goja",
           "duration": 226.0,
           "url": "https://www.youtube.com/watch?v=r6aaADPL1t8",
           "video_id": "r6aaADPL1t8"
@@ -26990,7 +28173,7 @@
         },
         {
           "title": "Magnum Bullets",
-          "artist": "Night runner - Topic",
+          "artist": "Night Runner - Topic",
           "duration": 243.0,
           "url": "https://www.youtube.com/watch?v=3ipUBRS75pw",
           "video_id": "3ipUBRS75pw"
@@ -27424,7 +28607,7 @@
         },
         {
           "title": "Nothing Left",
-          "artist": "JADE KEY - Topic",
+          "artist": "Jade Key - Topic",
           "duration": 177.0,
           "url": "https://www.youtube.com/watch?v=eag3Luh1FVY",
           "video_id": "eag3Luh1FVY"
@@ -27452,7 +28635,7 @@
         },
         {
           "title": "Crossed The Line",
-          "artist": "Wosai - Topic",
+          "artist": "Vosai - Topic",
           "duration": 148.0,
           "url": "https://www.youtube.com/watch?v=W7rFmua3bt4",
           "video_id": "W7rFmua3bt4"
@@ -27725,7 +28908,7 @@
         },
         {
           "title": "IRL",
-          "artist": "BEAUZ",
+          "artist": "Release - Topic",
           "duration": 182.0,
           "url": "https://www.youtube.com/watch?v=zxMo2VzRQz4",
           "video_id": "zxMo2VzRQz4"
@@ -28117,7 +29300,7 @@
         },
         {
           "title": "Sweet",
-          "artist": "I.Y.F.F.E. - Topic",
+          "artist": "IYFFE - Topic",
           "duration": 338.0,
           "url": "https://www.youtube.com/watch?v=67Gdpy_7YvM",
           "video_id": "67Gdpy_7YvM"
@@ -28131,7 +29314,7 @@
         },
         {
           "title": "Rain (Raise Spirit Remix)",
-          "artist": "Astronaut, Barely Alive - Topic",
+          "artist": "Astronaut - Topic",
           "duration": 298.0,
           "url": "https://www.youtube.com/watch?v=_Ko0YhYQSLw",
           "video_id": "_Ko0YhYQSLw"
@@ -28852,7 +30035,7 @@
         },
         {
           "title": "Dynamite (Haus of Panda Remix)",
-          "artist": "GISHIN",
+          "artist": "Release - Topic",
           "duration": 182.0,
           "url": "https://www.youtube.com/watch?v=lmqo33nUxlY",
           "video_id": "lmqo33nUxlY"
@@ -28936,7 +30119,7 @@
         },
         {
           "title": "Arlekino",
-          "artist": "Release - Topic",
+          "artist": "Alex Terrible",
           "duration": 255.0,
           "url": "https://www.youtube.com/watch?v=f3s_XkD6b7A",
           "video_id": "f3s_XkD6b7A"
@@ -29013,7 +30196,7 @@
         },
         {
           "title": "UN-APEX",
-          "artist": "TK from Ling tosite sigure - Topic",
+          "artist": "凛として時雨 / TK",
           "duration": 264.0,
           "url": "https://www.youtube.com/watch?v=sIix5L5rmGQ",
           "video_id": "sIix5L5rmGQ"
@@ -29202,7 +30385,7 @@
         },
         {
           "title": "Ghost Of You",
-          "artist": "BUTTER - Topic",
+          "artist": "butter - Topic",
           "duration": 157.0,
           "url": "https://www.youtube.com/watch?v=nRssYiCLtgc",
           "video_id": "nRssYiCLtgc"
@@ -29573,7 +30756,7 @@
         },
         {
           "title": "Свет",
-          "artist": "Образ - Topic",
+          "artist": "ОБРАЗ - Topic",
           "duration": 184.0,
           "url": "https://www.youtube.com/watch?v=2RKJklOXCFM",
           "video_id": "2RKJklOXCFM"
@@ -29818,11 +31001,11 @@
         }
       ],
       "track_count": 673,
-      "added_at": "2026-09-26T19:14:03",
-      "last_accessed": "2026-09-26T19:15:37"
+      "added_at": "2026-11-25T22:44:16",
+      "last_accessed": "2026-11-25T23:11:14"
     },
     {
-      "id": "acbb7fb01279",
+      "id": "76ca45fb4e1e",
       "platform": "spotify",
       "name": "2026-2 Spotify",
       "uploader": "",
@@ -29837,11 +31020,11 @@
         }
       ],
       "track_count": 1,
-      "added_at": "2026-09-26T19:14:05",
-      "last_accessed": "2026-09-26T19:15:39"
+      "added_at": "2026-11-25T22:44:18",
+      "last_accessed": "2026-11-25T22:49:23"
     },
     {
-      "id": "54c425579670",
+      "id": "2041463c53f0",
       "platform": "spotify",
       "name": "En bucle",
       "uploader": "",
@@ -30052,16 +31235,1500 @@
         }
       ],
       "track_count": 29,
-      "added_at": "2026-09-26T19:14:06",
-      "last_accessed": "2026-09-26T19:15:41"
+      "added_at": "2026-11-25T22:44:20",
+      "last_accessed": "2026-11-25T22:49:23"
     },
     {
-      "id": "69e56a8374bd",
+      "id": "4db0a1bd06ef",
       "platform": "youtube",
-      "name": "Post Punk y Ruso",
+      "name": "0 - Post Punk y Ruso",
       "uploader": "Matías Ignacio Ramírez Benavides",
-      "url": "https://music.youtube.com/playlist?list=PLMui2qQDIZtI",
+      "url": "https://music.youtube.com/playlist?list=PLMui2qQDIZtI&si=qef0C0Ak4EUrWZJY&drli=1",
       "tracks": [
+        {
+          "title": "Гроза",
+          "artist": "Сова - Topic",
+          "duration": 155.0,
+          "url": "https://www.youtube.com/watch?v=8O1DjzRsORo",
+          "video_id": "8O1DjzRsORo"
+        },
+        {
+          "title": "Фильмы",
+          "artist": "Molchat Doma",
+          "duration": 258.0,
+          "url": "https://www.youtube.com/watch?v=nVtSBNvAC7w",
+          "video_id": "nVtSBNvAC7w"
+        },
+        {
+          "title": "Не будем прощаться",
+          "artist": "Ploho Ploho",
+          "duration": 214.0,
+          "url": "https://www.youtube.com/watch?v=zCrlvfEOVIA",
+          "video_id": "zCrlvfEOVIA"
+        },
+        {
+          "title": "Deal with the Devil",
+          "artist": "Jfarrari",
+          "duration": 185.0,
+          "url": "https://www.youtube.com/watch?v=riNTuaVa4_0",
+          "video_id": "riNTuaVa4_0"
+        },
+        {
+          "title": "so evil",
+          "artist": "Computer Kill",
+          "duration": 200.0,
+          "url": "https://www.youtube.com/watch?v=pyycozGCXWo",
+          "video_id": "pyycozGCXWo"
+        },
+        {
+          "title": "Opening Windows",
+          "artist": "Forever Grey",
+          "duration": 224.0,
+          "url": "https://www.youtube.com/watch?v=UGeNAwbJEWw",
+          "video_id": "UGeNAwbJEWw"
+        },
+        {
+          "title": "Fuera de Órbita",
+          "artist": "Vilevo",
+          "duration": 261.0,
+          "url": "https://www.youtube.com/watch?v=G6WoglX1V9k",
+          "video_id": "G6WoglX1V9k"
+        },
+        {
+          "title": "Осколки",
+          "artist": "Перемотка - Topic",
+          "duration": 231.0,
+          "url": "https://www.youtube.com/watch?v=qOqmXS_kZIA",
+          "video_id": "qOqmXS_kZIA"
+        },
+        {
+          "title": "Paper Empire",
+          "artist": "Jfarrari",
+          "duration": 183.0,
+          "url": "https://www.youtube.com/watch?v=j5BcqkC4e3o",
+          "video_id": "j5BcqkC4e3o"
+        },
+        {
+          "title": "Южный ветер",
+          "artist": "Перемотка - Topic",
+          "duration": 237.0,
+          "url": "https://www.youtube.com/watch?v=C7efgFcpXD0",
+          "video_id": "C7efgFcpXD0"
+        },
+        {
+          "title": "Meadow",
+          "artist": "Twin Tribes",
+          "duration": 213.0,
+          "url": "https://www.youtube.com/watch?v=laB7DQWwLMk",
+          "video_id": "laB7DQWwLMk"
+        },
+        {
+          "title": "Shadows",
+          "artist": "Twin Tribes",
+          "duration": 188.0,
+          "url": "https://www.youtube.com/watch?v=hjLbKU6_xKc",
+          "video_id": "hjLbKU6_xKc"
+        },
+        {
+          "title": "Morir es sólo despertar",
+          "artist": "Caminatas Nocturnas",
+          "duration": 200.0,
+          "url": "https://www.youtube.com/watch?v=IkIlDLnGSgY",
+          "video_id": "IkIlDLnGSgY"
+        },
+        {
+          "title": "Вечер грустных пар",
+          "artist": "Ploho Ploho",
+          "duration": 204.0,
+          "url": "https://www.youtube.com/watch?v=FV_-8DWuq5w",
+          "video_id": "FV_-8DWuq5w"
+        },
+        {
+          "title": "Танок",
+          "artist": "DK Energetyk",
+          "duration": 197.0,
+          "url": "https://www.youtube.com/watch?v=Lrr4g57IkO4",
+          "video_id": "Lrr4g57IkO4"
+        },
+        {
+          "title": "Босиком",
+          "artist": "Перемотка - Topic",
+          "duration": 142.0,
+          "url": "https://www.youtube.com/watch?v=hA-3OQR709E",
+          "video_id": "hA-3OQR709E"
+        },
+        {
+          "title": "Огни",
+          "artist": "Дедовский свитер - Topic",
+          "duration": 165.0,
+          "url": "https://www.youtube.com/watch?v=Os8Q9oRNlBY",
+          "video_id": "Os8Q9oRNlBY"
+        },
+        {
+          "title": "Вчера я был собакой",
+          "artist": "Kill me, ACE!",
+          "duration": 179.0,
+          "url": "https://www.youtube.com/watch?v=rH9B4GIF2VE",
+          "video_id": "rH9B4GIF2VE"
+        },
+        {
+          "title": "8 Estólido",
+          "artist": "Guerra Fría",
+          "duration": 232.0,
+          "url": "https://www.youtube.com/watch?v=pbkzS_zWvxs",
+          "video_id": "pbkzS_zWvxs"
+        },
+        {
+          "title": "Ставлю на Зеро",
+          "artist": "CHERNIKOVSKAYA HATA",
+          "duration": 197.0,
+          "url": "https://www.youtube.com/watch?v=c_K-LWFFm5s",
+          "video_id": "c_K-LWFFm5s"
+        },
+        {
+          "title": "Перечекаю молодість",
+          "artist": "SUDNO",
+          "duration": 168.0,
+          "url": "https://www.youtube.com/watch?v=sOb91K-_ESM",
+          "video_id": "sOb91K-_ESM"
+        },
+        {
+          "title": "Rain Man",
+          "artist": "Alone in My Room - Topic",
+          "duration": 145.0,
+          "url": "https://www.youtube.com/watch?v=zq0THWhvwzw",
+          "video_id": "zq0THWhvwzw"
+        },
+        {
+          "title": "Diversión Tipo 3",
+          "artist": "Cámara Chilena de la Destrucción - Topic",
+          "duration": 283.0,
+          "url": "https://www.youtube.com/watch?v=ADfVlHdvLDM",
+          "video_id": "ADfVlHdvLDM"
+        },
+        {
+          "title": "иж-412",
+          "artist": "radiotehnika",
+          "duration": 255.0,
+          "url": "https://www.youtube.com/watch?v=-dF4_noq57U",
+          "video_id": "-dF4_noq57U"
+        },
+        {
+          "title": "Ответа Нет / Otveta Net",
+          "artist": "Molchat Doma",
+          "duration": 243.0,
+          "url": "https://www.youtube.com/watch?v=K8cpCG5T44o",
+          "video_id": "K8cpCG5T44o"
+        },
+        {
+          "title": "горемыка - дурак",
+          "artist": "горемыка",
+          "duration": 140.0,
+          "url": "https://www.youtube.com/watch?v=pLe9A2YAZQc",
+          "video_id": "pLe9A2YAZQc"
+        },
+        {
+          "title": "Взгляд",
+          "artist": "Радиозавод - Topic",
+          "duration": 186.0,
+          "url": "https://www.youtube.com/watch?v=0C4JB-Uh6S0",
+          "video_id": "0C4JB-Uh6S0"
+        },
+        {
+          "title": "Точка-черта",
+          "artist": "Son, Fire! - Topic",
+          "duration": 204.0,
+          "url": "https://www.youtube.com/watch?v=JB70rWtz8k8",
+          "video_id": "JB70rWtz8k8"
+        },
+        {
+          "title": "Проблемы с головой",
+          "artist": "Buerak - Topic",
+          "duration": 160.0,
+          "url": "https://www.youtube.com/watch?v=zCZ5K0YOcB0",
+          "video_id": "zCZ5K0YOcB0"
+        },
+        {
+          "title": "Бруклин Нью-Йорк",
+          "artist": "Улица Восток",
+          "duration": 210.0,
+          "url": "https://www.youtube.com/watch?v=96VQ1E5YZf4",
+          "video_id": "96VQ1E5YZf4"
+        },
+        {
+          "title": "FUMAR",
+          "artist": "FRENCH POLICE",
+          "duration": 179.0,
+          "url": "https://www.youtube.com/watch?v=F85JznqfuDA",
+          "video_id": "F85JznqfuDA"
+        },
+        {
+          "title": "Солнце",
+          "artist": "Перемотка - Topic",
+          "duration": 166.0,
+          "url": "https://www.youtube.com/watch?v=QHUxjLs5OIY",
+          "video_id": "QHUxjLs5OIY"
+        },
+        {
+          "title": "Дождь, пар и скорость",
+          "artist": "Son, Fire! - Topic",
+          "duration": 224.0,
+          "url": "https://www.youtube.com/watch?v=T8xZ8Ogt0hY",
+          "video_id": "T8xZ8Ogt0hY"
+        },
+        {
+          "title": "Сердце получает нож",
+          "artist": "Ploho Ploho",
+          "duration": 132.0,
+          "url": "https://www.youtube.com/watch?v=LvlwnKbUAvo",
+          "video_id": "LvlwnKbUAvo"
+        },
+        {
+          "title": "Коллизия",
+          "artist": "Kill me, ACE!",
+          "duration": 204.0,
+          "url": "https://www.youtube.com/watch?v=jzehg8PXDZE",
+          "video_id": "jzehg8PXDZE"
+        },
+        {
+          "title": "Самолёты",
+          "artist": "Перемотка - Topic",
+          "duration": 256.0,
+          "url": "https://www.youtube.com/watch?v=AoLvLIRI_pI",
+          "video_id": "AoLvLIRI_pI"
+        },
+        {
+          "title": "Я Не Коммунист",
+          "artist": "Molchat Doma",
+          "duration": 193.0,
+          "url": "https://www.youtube.com/watch?v=asl0p5Hwbg0",
+          "video_id": "asl0p5Hwbg0"
+        },
+        {
+          "title": "Стреляй",
+          "artist": "Перемотка - Topic",
+          "duration": 313.0,
+          "url": "https://www.youtube.com/watch?v=TGCFIs65YpQ",
+          "video_id": "TGCFIs65YpQ"
+        },
+        {
+          "title": "Кожанные туфли",
+          "artist": "Buerak - Topic",
+          "duration": 165.0,
+          "url": "https://www.youtube.com/watch?v=4OpQK7Cmffw",
+          "video_id": "4OpQK7Cmffw"
+        },
+        {
+          "title": "All I Want Us to Be Is Happy",
+          "artist": "Jfarrari",
+          "duration": 202.0,
+          "url": "https://www.youtube.com/watch?v=8v2yqZSqG_U",
+          "video_id": "8v2yqZSqG_U"
+        },
+        {
+          "title": "Кофе и сигареты",
+          "artist": "Son, Fire! - Topic",
+          "duration": 220.0,
+          "url": "https://www.youtube.com/watch?v=RXUFyt73ubc",
+          "video_id": "RXUFyt73ubc"
+        },
+        {
+          "title": "Не Мерзни",
+          "artist": "Давай на ты",
+          "duration": 208.0,
+          "url": "https://www.youtube.com/watch?v=JyDhmtsFwTE",
+          "video_id": "JyDhmtsFwTE"
+        },
+        {
+          "title": "Dissolution",
+          "artist": "MatAre - Topic",
+          "duration": 206.0,
+          "url": "https://www.youtube.com/watch?v=Ik1AzMT-d9k",
+          "video_id": "Ik1AzMT-d9k"
+        },
+        {
+          "title": "Soledad",
+          "artist": "Heels",
+          "duration": 156.0,
+          "url": "https://www.youtube.com/watch?v=GhSdBDCNGOs",
+          "video_id": "GhSdBDCNGOs"
+        },
+        {
+          "title": "Притяжение",
+          "artist": "Ploho Ploho",
+          "duration": 228.0,
+          "url": "https://www.youtube.com/watch?v=Ola1TS0bIMc",
+          "video_id": "Ola1TS0bIMc"
+        },
+        {
+          "title": "Bailando En La Obscuridad",
+          "artist": "Espectros - Topic",
+          "duration": 203.0,
+          "url": "https://www.youtube.com/watch?v=U-8REPxuOk0",
+          "video_id": "U-8REPxuOk0"
+        },
+        {
+          "title": "Пожалуйста",
+          "artist": "Сова - Topic",
+          "duration": 174.0,
+          "url": "https://www.youtube.com/watch?v=71pUdVNcHNo",
+          "video_id": "71pUdVNcHNo"
+        },
+        {
+          "title": "Акцент не вылечить",
+          "artist": "Release - Topic",
+          "duration": 154.0,
+          "url": "https://www.youtube.com/watch?v=2i7iT5erMcY",
+          "video_id": "2i7iT5erMcY"
+        },
+        {
+          "title": "Me Hechizas",
+          "artist": "Karl Neudert - Topic",
+          "duration": 157.0,
+          "url": "https://www.youtube.com/watch?v=OhpTOKguT0k",
+          "video_id": "OhpTOKguT0k"
+        },
+        {
+          "title": "Люди Надоели",
+          "artist": "Molchat Doma",
+          "duration": 179.0,
+          "url": "https://www.youtube.com/watch?v=ZJHtN8ofmwQ",
+          "video_id": "ZJHtN8ofmwQ"
+        },
+        {
+          "title": "Неважно (Speed Up)",
+          "artist": "Buerak - Topic",
+          "duration": 139.0,
+          "url": "https://www.youtube.com/watch?v=bqJ2MPLTNfw",
+          "video_id": "bqJ2MPLTNfw"
+        },
+        {
+          "title": "Главный герой",
+          "artist": "Сова - Topic",
+          "duration": 195.0,
+          "url": "https://www.youtube.com/watch?v=urc0vAKa2dQ",
+          "video_id": "urc0vAKa2dQ"
+        },
+        {
+          "title": "Мир не видит твоей простоты",
+          "artist": "Перемотка - Topic",
+          "duration": 212.0,
+          "url": "https://www.youtube.com/watch?v=in2fNKnFxTg",
+          "video_id": "in2fNKnFxTg"
+        },
+        {
+          "title": "Зачем нужна красота?",
+          "artist": "Улица Восток",
+          "duration": 167.0,
+          "url": "https://www.youtube.com/watch?v=5Ki2KQmEZgU",
+          "video_id": "5Ki2KQmEZgU"
+        },
+        {
+          "title": "flamethrower",
+          "artist": "ded reception",
+          "duration": 180.0,
+          "url": "https://www.youtube.com/watch?v=17zrvmfRQVE",
+          "video_id": "17zrvmfRQVE"
+        },
+        {
+          "title": "Две тысячи третий год",
+          "artist": "Перемотка - Topic",
+          "duration": 161.0,
+          "url": "https://www.youtube.com/watch?v=GUybRuKmW-4",
+          "video_id": "GUybRuKmW-4"
+        },
+        {
+          "title": "Твоего балкона свет",
+          "artist": "Перемотка - Topic",
+          "duration": 253.0,
+          "url": "https://www.youtube.com/watch?v=XABOxQxWNxQ",
+          "video_id": "XABOxQxWNxQ"
+        },
+        {
+          "title": "Listen To Me",
+          "artist": "Vilevo",
+          "duration": 164.0,
+          "url": "https://www.youtube.com/watch?v=o1cCM4Ru21k",
+          "video_id": "o1cCM4Ru21k"
+        },
+        {
+          "title": "evening",
+          "artist": "Corn Wave",
+          "duration": 258.0,
+          "url": "https://www.youtube.com/watch?v=NCUVY9Gua9o",
+          "video_id": "NCUVY9Gua9o"
+        },
+        {
+          "title": "-",
+          "artist": "Lebanon Hanover",
+          "duration": 199.0,
+          "url": "https://www.youtube.com/watch?v=QKcwoOxT9II",
+          "video_id": "QKcwoOxT9II"
+        },
+        {
+          "title": "Кто мы, откуда, куда мы идем",
+          "artist": "Son, Fire! - Topic",
+          "duration": 231.0,
+          "url": "https://www.youtube.com/watch?v=VHF0cM8kfsI",
+          "video_id": "VHF0cM8kfsI"
+        },
+        {
+          "title": "Песни старых кассет",
+          "artist": "Сова - Topic",
+          "duration": 195.0,
+          "url": "https://www.youtube.com/watch?v=7SG5xptqLcA",
+          "video_id": "7SG5xptqLcA"
+        },
+        {
+          "title": "Black Rose",
+          "artist": "This Cold Night",
+          "duration": 227.0,
+          "url": "https://www.youtube.com/watch?v=1XHXgUNAG80",
+          "video_id": "1XHXgUNAG80"
+        },
+        {
+          "title": "Gente Normal",
+          "artist": "Guerra Fría",
+          "duration": 155.0,
+          "url": "https://www.youtube.com/watch?v=wo767_2zpMk",
+          "video_id": "wo767_2zpMk"
+        },
+        {
+          "title": "Oblevanoe Sudno",
+          "artist": "пивзавод2077",
+          "duration": 138.0,
+          "url": "https://www.youtube.com/watch?v=Ih4kODkcARg",
+          "video_id": "Ih4kODkcARg"
+        },
+        {
+          "title": "Запомню",
+          "artist": "Улица Восток",
+          "duration": 186.0,
+          "url": "https://www.youtube.com/watch?v=Df4KbfxxnM4",
+          "video_id": "Df4KbfxxnM4"
+        },
+        {
+          "title": "Мой Хороший Друг",
+          "artist": "PERMSKY KRAY",
+          "duration": 186.0,
+          "url": "https://www.youtube.com/watch?v=rCDY-2Opsww",
+          "video_id": "rCDY-2Opsww"
+        },
+        {
+          "title": "Все хотят тепла (Товарищ Астроном)",
+          "artist": "Перемотка - Topic",
+          "duration": 142.0,
+          "url": "https://www.youtube.com/watch?v=PHFbiSw5Cxc",
+          "video_id": "PHFbiSw5Cxc"
+        },
+        {
+          "title": "Звезды",
+          "artist": "Molchat Doma",
+          "duration": 231.0,
+          "url": "https://www.youtube.com/watch?v=JVQMuSWZxDM",
+          "video_id": "JVQMuSWZxDM"
+        },
+        {
+          "title": "10 Cenizas del Tiempo",
+          "artist": "Guerra Fría",
+          "duration": 183.0,
+          "url": "https://www.youtube.com/watch?v=_pRKFC_76z0",
+          "video_id": "_pRKFC_76z0"
+        },
+        {
+          "title": "Тихі Ночі",
+          "artist": "ORFEI",
+          "duration": 172.0,
+          "url": "https://www.youtube.com/watch?v=d5MJdFBVFIM",
+          "video_id": "d5MJdFBVFIM"
+        },
+        {
+          "title": "Тут було місто",
+          "artist": "SUDNO",
+          "duration": 206.0,
+          "url": "https://www.youtube.com/watch?v=mPJyR1KyQMk",
+          "video_id": "mPJyR1KyQMk"
+        },
+        {
+          "title": "Бесконечное лето",
+          "artist": "Перемотка - Topic",
+          "duration": 184.0,
+          "url": "https://www.youtube.com/watch?v=Th6acbb1OTk",
+          "video_id": "Th6acbb1OTk"
+        },
+        {
+          "title": "дети немой страны",
+          "artist": "конец солнечных дней - Topic",
+          "duration": 133.0,
+          "url": "https://www.youtube.com/watch?v=LTbkASq1DG8",
+          "video_id": "LTbkASq1DG8"
+        },
+        {
+          "title": "Сыграй еще раз",
+          "artist": "Ploho Ploho",
+          "duration": 214.0,
+          "url": "https://www.youtube.com/watch?v=Kpg9m8y_Flc",
+          "video_id": "Kpg9m8y_Flc"
+        },
+        {
+          "title": "Війна закінчиться",
+          "artist": "SUDNO",
+          "duration": 207.0,
+          "url": "https://www.youtube.com/watch?v=vnLDNqy6esg",
+          "video_id": "vnLDNqy6esg"
+        },
+        {
+          "title": "Я тебя люблю",
+          "artist": "Где Фантом? / Gde Fantom?",
+          "duration": 197.0,
+          "url": "https://www.youtube.com/watch?v=1MveGWvi3I4",
+          "video_id": "1MveGWvi3I4"
+        },
+        {
+          "title": "Касета",
+          "artist": "SadSvit",
+          "duration": 145.0,
+          "url": "https://www.youtube.com/watch?v=BKdXNhY1oyY",
+          "video_id": "BKdXNhY1oyY"
+        },
+        {
+          "title": "Телевизор",
+          "artist": "Сова - Topic",
+          "duration": 161.0,
+          "url": "https://www.youtube.com/watch?v=bxSVV6FV_mM",
+          "video_id": "bxSVV6FV_mM"
+        },
+        {
+          "title": "Любить и Выполнять / Lubit' I Vypolnyat'",
+          "artist": "Molchat Doma",
+          "duration": 327.0,
+          "url": "https://www.youtube.com/watch?v=sHu2zJFShA8",
+          "video_id": "sHu2zJFShA8"
+        },
+        {
+          "title": "Гипербореи",
+          "artist": "Чернозем и Звезды - Topic",
+          "duration": 149.0,
+          "url": "https://www.youtube.com/watch?v=UTpntn1ENJI",
+          "video_id": "UTpntn1ENJI"
+        },
+        {
+          "title": "Lonely (2025)",
+          "artist": "Vilevo",
+          "duration": 196.0,
+          "url": "https://www.youtube.com/watch?v=bV8VFZWyOhQ",
+          "video_id": "bV8VFZWyOhQ"
+        },
+        {
+          "title": "мёртвый вечер",
+          "artist": "мой друг магнитофон - Topic",
+          "duration": 390.0,
+          "url": "https://www.youtube.com/watch?v=ctiLrseRpOQ",
+          "video_id": "ctiLrseRpOQ"
+        },
+        {
+          "title": "Тунельний робітник",
+          "artist": "The last passenger",
+          "duration": 188.0,
+          "url": "https://www.youtube.com/watch?v=5ycDhEn-Kok",
+          "video_id": "5ycDhEn-Kok"
+        },
+        {
+          "title": "Decently",
+          "artist": "Jfarrari",
+          "duration": 263.0,
+          "url": "https://www.youtube.com/watch?v=Ar9K2HAkfvs",
+          "video_id": "Ar9K2HAkfvs"
+        },
+        {
+          "title": "уеду далеко",
+          "artist": "конец солнечных дней - Topic",
+          "duration": 162.0,
+          "url": "https://www.youtube.com/watch?v=k1oFkbgUnxE",
+          "video_id": "k1oFkbgUnxE"
+        },
+        {
+          "title": "всё сложно",
+          "artist": "егорbez - Topic",
+          "duration": 138.0,
+          "url": "https://www.youtube.com/watch?v=_MBR_COPk34",
+          "video_id": "_MBR_COPk34"
+        },
+        {
+          "title": "Красива",
+          "artist": "Перемотка - Topic",
+          "duration": 194.0,
+          "url": "https://www.youtube.com/watch?v=1NxcauWpfXU",
+          "video_id": "1NxcauWpfXU"
+        },
+        {
+          "title": "Дворы",
+          "artist": "ssshhhiiittt!",
+          "duration": 165.0,
+          "url": "https://www.youtube.com/watch?v=HuoZ6msozT8",
+          "video_id": "HuoZ6msozT8"
+        },
+        {
+          "title": "valurile",
+          "artist": "machedon",
+          "duration": 134.0,
+          "url": "https://www.youtube.com/watch?v=3vFUoR9z7Os",
+          "video_id": "3vFUoR9z7Os"
+        },
+        {
+          "title": "Только не засыпай",
+          "artist": "Son, Fire! - Topic",
+          "duration": 226.0,
+          "url": "https://www.youtube.com/watch?v=FNVpWayD4KI",
+          "video_id": "FNVpWayD4KI"
+        },
+        {
+          "title": "Пусть поет оружие",
+          "artist": "Улица Восток",
+          "duration": 116.0,
+          "url": "https://www.youtube.com/watch?v=XCKfrMPaPwY",
+          "video_id": "XCKfrMPaPwY"
+        },
+        {
+          "title": "Белая Полоса / Belaya Polosa",
+          "artist": "Molchat Doma",
+          "duration": 294.0,
+          "url": "https://www.youtube.com/watch?v=jy5VYXkVD84",
+          "video_id": "jy5VYXkVD84"
+        },
+        {
+          "title": "Dead2Me",
+          "artist": "HXVSFLY",
+          "duration": 181.0,
+          "url": "https://www.youtube.com/watch?v=meq52emJ4MA",
+          "video_id": "meq52emJ4MA"
+        },
+        {
+          "title": "Y Ahora Que No Estás",
+          "artist": "Guerra Fría",
+          "duration": 204.0,
+          "url": "https://www.youtube.com/watch?v=1KxOv4YBxdE",
+          "video_id": "1KxOv4YBxdE"
+        },
+        {
+          "title": "Полиэтилен",
+          "artist": "SIZOR",
+          "duration": 170.0,
+          "url": "https://www.youtube.com/watch?v=NrFx9E62y54",
+          "video_id": "NrFx9E62y54"
+        },
+        {
+          "title": "Смысла нет",
+          "artist": "Венст - Topic",
+          "duration": 162.0,
+          "url": "https://www.youtube.com/watch?v=58KDCwglCoM",
+          "video_id": "58KDCwglCoM"
+        },
+        {
+          "title": "Не дощ",
+          "artist": "DK Energetyk",
+          "duration": 211.0,
+          "url": "https://www.youtube.com/watch?v=06Usyu7ZCQE",
+          "video_id": "06Usyu7ZCQE"
+        },
+        {
+          "title": "The Eye",
+          "artist": "WITCHZ",
+          "duration": 167.0,
+          "url": "https://www.youtube.com/watch?v=b1k6-fhhX7k",
+          "video_id": "b1k6-fhhX7k"
+        },
+        {
+          "title": "Колесом / Kolesom",
+          "artist": "Molchat Doma",
+          "duration": 264.0,
+          "url": "https://www.youtube.com/watch?v=OaGmJOzf17Q",
+          "video_id": "OaGmJOzf17Q"
+        },
+        {
+          "title": "Ты не верь слезам",
+          "artist": "Release - Topic",
+          "duration": 200.0,
+          "url": "https://www.youtube.com/watch?v=RfImc4FzcUo",
+          "video_id": "RfImc4FzcUo"
+        },
+        {
+          "title": "Fantasmas (Ash Code Remix)",
+          "artist": "Twin Tribes",
+          "duration": 219.0,
+          "url": "https://www.youtube.com/watch?v=OOORlxp4FxA",
+          "video_id": "OOORlxp4FxA"
+        },
+        {
+          "title": "Ty Zhe Ne Znaesh (The Bug Remix)",
+          "artist": "Molchat Doma",
+          "duration": 232.0,
+          "url": "https://www.youtube.com/watch?v=kmwi_Hbeac0",
+          "video_id": "kmwi_Hbeac0"
+        },
+        {
+          "title": "повод",
+          "artist": "Давай на ты",
+          "duration": 165.0,
+          "url": "https://www.youtube.com/watch?v=t3lOmifJPIE",
+          "video_id": "t3lOmifJPIE"
+        },
+        {
+          "title": "Она всегда",
+          "artist": "Son, Fire! - Topic",
+          "duration": 223.0,
+          "url": "https://www.youtube.com/watch?v=oNcAxvndSg4",
+          "video_id": "oNcAxvndSg4"
+        },
+        {
+          "title": "Ya Tak Ustal (Overseer Remix)",
+          "artist": "Molchat Doma",
+          "duration": 365.0,
+          "url": "https://www.youtube.com/watch?v=M-9E8-gkWn8",
+          "video_id": "M-9E8-gkWn8"
+        },
+        {
+          "title": "Broken Tomorrow",
+          "artist": "Casket Cassette",
+          "duration": 211.0,
+          "url": "https://www.youtube.com/watch?v=YTczHmENHD8",
+          "video_id": "YTczHmENHD8"
+        },
+        {
+          "title": "Upir (feat. NITE) (NITE Remix)",
+          "artist": "Twin Tribes",
+          "duration": 170.0,
+          "url": "https://www.youtube.com/watch?v=IKwryLFrSlI",
+          "video_id": "IKwryLFrSlI"
+        },
+        {
+          "title": "Shadow Queen",
+          "artist": "Jfarrari",
+          "duration": 207.0,
+          "url": "https://www.youtube.com/watch?v=TU5ft2Psews",
+          "video_id": "TU5ft2Psews"
+        },
+        {
+          "title": "Дождь",
+          "artist": "Квартира номер 6 - Topic",
+          "duration": 213.0,
+          "url": "https://www.youtube.com/watch?v=wgDxTMvMeA4",
+          "video_id": "wgDxTMvMeA4"
+        },
+        {
+          "title": "Встретимся во сне",
+          "artist": "Дурной Вкус",
+          "duration": 207.0,
+          "url": "https://www.youtube.com/watch?v=QNe7DvJqX3A",
+          "video_id": "QNe7DvJqX3A"
+        },
+        {
+          "title": "Друг",
+          "artist": "Давай на ты",
+          "duration": 192.0,
+          "url": "https://www.youtube.com/watch?v=68SoMENvN6M",
+          "video_id": "68SoMENvN6M"
+        },
+        {
+          "title": "Судно (Борис Рыжий)",
+          "artist": "Molchat Doma",
+          "duration": 142.0,
+          "url": "https://www.youtube.com/watch?v=s1ATTIQrmIQ",
+          "video_id": "s1ATTIQrmIQ"
+        },
+        {
+          "title": "Nevroză",
+          "artist": "machedon",
+          "duration": 209.0,
+          "url": "https://www.youtube.com/watch?v=TQrcORYIeLQ",
+          "video_id": "TQrcORYIeLQ"
+        },
+        {
+          "title": "Monolith (ULTRA SUNN Remix)",
+          "artist": "Twin Tribes",
+          "duration": 272.0,
+          "url": "https://www.youtube.com/watch?v=w9XC5TnURic",
+          "video_id": "w9XC5TnURic"
+        },
+        {
+          "title": "Холодные стены",
+          "artist": "SIZOR",
+          "duration": 201.0,
+          "url": "https://www.youtube.com/watch?v=MluMHeW_VQ4",
+          "video_id": "MluMHeW_VQ4"
+        },
+        {
+          "title": "Hoy Solo Quiero Odiar (LADY VENENO Remix)",
+          "artist": "Vacíos Cuerpos",
+          "duration": 229.0,
+          "url": "https://www.youtube.com/watch?v=aafWFhxKPvU",
+          "video_id": "aafWFhxKPvU"
+        },
+        {
+          "title": "Вчера",
+          "artist": "PERMSKY KRAY",
+          "duration": 205.0,
+          "url": "https://www.youtube.com/watch?v=SVomI4WRaWg",
+          "video_id": "SVomI4WRaWg"
+        },
+        {
+          "title": "На другом берегу реки",
+          "artist": "Улица Восток",
+          "duration": 191.0,
+          "url": "https://www.youtube.com/watch?v=uVIER5yZN1I",
+          "video_id": "uVIER5yZN1I"
+        },
+        {
+          "title": "Кот",
+          "artist": "Давай на ты",
+          "duration": 147.0,
+          "url": "https://www.youtube.com/watch?v=G22V0m9BVQg",
+          "video_id": "G22V0m9BVQg"
+        },
+        {
+          "title": "Сон / Son",
+          "artist": "Molchat Doma",
+          "duration": 367.0,
+          "url": "https://www.youtube.com/watch?v=DaHXFgQ90eo",
+          "video_id": "DaHXFgQ90eo"
+        },
+        {
+          "title": "все неважно",
+          "artist": "SIZOR",
+          "duration": 159.0,
+          "url": "https://www.youtube.com/watch?v=kPLCFXt671o",
+          "video_id": "kPLCFXt671o"
+        },
+        {
+          "title": "En Algún Lugar del Ayer",
+          "artist": "Guerra Fría",
+          "duration": 179.0,
+          "url": "https://www.youtube.com/watch?v=IipLiXFPUj0",
+          "video_id": "IipLiXFPUj0"
+        },
+        {
+          "title": "Симуляция",
+          "artist": "SIZOR",
+          "duration": 177.0,
+          "url": "https://www.youtube.com/watch?v=dF8UkLY5rZ0",
+          "video_id": "dF8UkLY5rZ0"
+        },
+        {
+          "title": "Margarita Siempre Viva - Refugio (Video Oficial)",
+          "artist": "Margarita Siempre Viva",
+          "duration": 185.0,
+          "url": "https://www.youtube.com/watch?v=2m5vpz7ufSY",
+          "video_id": "2m5vpz7ufSY"
+        },
+        {
+          "title": "Чёрными крыльями",
+          "artist": "Сова - Topic",
+          "duration": 222.0,
+          "url": "https://www.youtube.com/watch?v=pbqhZZH8knQ",
+          "video_id": "pbqhZZH8knQ"
+        },
+        {
+          "title": "Супермарио",
+          "artist": "Перемотка - Topic",
+          "duration": 143.0,
+          "url": "https://www.youtube.com/watch?v=KcrX2pO-2VM",
+          "video_id": "KcrX2pO-2VM"
+        },
+        {
+          "title": "Sweet Cherry Lipgloss",
+          "artist": "DEWS PEGAHORN",
+          "duration": 138.0,
+          "url": "https://www.youtube.com/watch?v=ziFxIkO516g",
+          "video_id": "ziFxIkO516g"
+        },
+        {
+          "title": "на пороге весны",
+          "artist": "Давай на ты",
+          "duration": 208.0,
+          "url": "https://www.youtube.com/watch?v=VzJjCN-Ev3U",
+          "video_id": "VzJjCN-Ev3U"
+        },
+        {
+          "title": "Трюмы кораблей",
+          "artist": "BLAZH post-punk",
+          "duration": 257.0,
+          "url": "https://www.youtube.com/watch?v=tE6kCokzhHo",
+          "video_id": "tE6kCokzhHo"
+        },
+        {
+          "title": "Self Aware",
+          "artist": "Temper City",
+          "duration": 181.0,
+          "url": "https://www.youtube.com/watch?v=R-hYM3BqTbA",
+          "video_id": "R-hYM3BqTbA"
+        },
+        {
+          "title": "Следы на снегу",
+          "artist": "Улица Восток",
+          "duration": 218.0,
+          "url": "https://www.youtube.com/watch?v=WI1V1Cyjd4Y",
+          "video_id": "WI1V1Cyjd4Y"
+        },
+        {
+          "title": "Мотылёк",
+          "artist": "Release - Topic",
+          "duration": 173.0,
+          "url": "https://www.youtube.com/watch?v=4hHzDDpb4LY",
+          "video_id": "4hHzDDpb4LY"
+        },
+        {
+          "title": "этажи",
+          "artist": "radiotehnika",
+          "duration": 274.0,
+          "url": "https://www.youtube.com/watch?v=MJYmpX7ZcYQ",
+          "video_id": "MJYmpX7ZcYQ"
+        },
+        {
+          "title": "Kiss Me I'm Dying",
+          "artist": "This Eternal Decay - Topic",
+          "duration": 246.0,
+          "url": "https://www.youtube.com/watch?v=0cij4JQP9Vs",
+          "video_id": "0cij4JQP9Vs"
+        },
+        {
+          "title": "Курю под дождем",
+          "artist": "юность грома - Topic",
+          "duration": 131.0,
+          "url": "https://www.youtube.com/watch?v=8wLmYAy_NSk",
+          "video_id": "8wLmYAy_NSk"
+        },
+        {
+          "title": "Love Is Pain",
+          "artist": "The Spoiled",
+          "duration": 202.0,
+          "url": "https://www.youtube.com/watch?v=0JdxOJZ5T44",
+          "video_id": "0JdxOJZ5T44"
+        },
+        {
+          "title": "End In Tears",
+          "artist": "NITE",
+          "duration": 176.0,
+          "url": "https://www.youtube.com/watch?v=j_vUW23advA",
+          "video_id": "j_vUW23advA"
+        },
+        {
+          "title": "Тайна",
+          "artist": "Дурной Вкус",
+          "duration": 206.0,
+          "url": "https://www.youtube.com/watch?v=IdVpQ7lVuA8",
+          "video_id": "IdVpQ7lVuA8"
+        },
+        {
+          "title": "Неважно",
+          "artist": "Buerak - Topic",
+          "duration": 152.0,
+          "url": "https://www.youtube.com/watch?v=P8j_x3zhbvQ",
+          "video_id": "P8j_x3zhbvQ"
+        },
+        {
+          "title": "Dark Abyss",
+          "artist": "Jah Phnx",
+          "duration": 178.0,
+          "url": "https://www.youtube.com/watch?v=mBArOpniBZE",
+          "video_id": "mBArOpniBZE"
+        },
+        {
+          "title": "Running Away (Into You)",
+          "artist": "Anthony Valentino",
+          "duration": 183.0,
+          "url": "https://www.youtube.com/watch?v=sw73SmoFiDQ",
+          "video_id": "sw73SmoFiDQ"
+        },
+        {
+          "title": "SIZOR - СНОВА ЭТОТ СОН (2022)",
+          "artist": "SIZOR",
+          "duration": 185.0,
+          "url": "https://www.youtube.com/watch?v=VDoMEzaiY1I",
+          "video_id": "VDoMEzaiY1I"
+        },
+        {
+          "title": "Красота не спасёт мир",
+          "artist": "Ploho Ploho",
+          "duration": 212.0,
+          "url": "https://www.youtube.com/watch?v=9sX5u0D__eA",
+          "video_id": "9sX5u0D__eA"
+        },
+        {
+          "title": "13th Floor",
+          "artist": "Jade Lyel",
+          "duration": 157.0,
+          "url": "https://www.youtube.com/watch?v=rUbMXyOGg-g",
+          "video_id": "rUbMXyOGg-g"
+        },
+        {
+          "title": "Холоднi oчi",
+          "artist": "Улица Восток",
+          "duration": 158.0,
+          "url": "https://www.youtube.com/watch?v=PcDR4Y85A68",
+          "video_id": "PcDR4Y85A68"
+        },
+        {
+          "title": "Тонкая нить",
+          "artist": "Улица Восток",
+          "duration": 221.0,
+          "url": "https://www.youtube.com/watch?v=blXEdVtjcn0",
+          "video_id": "blXEdVtjcn0"
+        },
+        {
+          "title": "настоящая любовь",
+          "artist": "Давай на ты",
+          "duration": 192.0,
+          "url": "https://www.youtube.com/watch?v=MAq_AjAJvis",
+          "video_id": "MAq_AjAJvis"
+        },
+        {
+          "title": "The Unknowing",
+          "artist": "Jfarrari",
+          "duration": 198.0,
+          "url": "https://www.youtube.com/watch?v=DJoPdsGMbH8",
+          "video_id": "DJoPdsGMbH8"
+        },
+        {
+          "title": "My Fire",
+          "artist": "Jfarrari",
+          "duration": 171.0,
+          "url": "https://www.youtube.com/watch?v=sU2y69UwzIw",
+          "video_id": "sU2y69UwzIw"
+        },
+        {
+          "title": "Напалм",
+          "artist": "Ploho Ploho",
+          "duration": 228.0,
+          "url": "https://www.youtube.com/watch?v=ItKI5b1kr6A",
+          "video_id": "ItKI5b1kr6A"
+        },
+        {
+          "title": "Наши дни",
+          "artist": "Улица Восток",
+          "duration": 174.0,
+          "url": "https://www.youtube.com/watch?v=LvmmT03XuYA",
+          "video_id": "LvmmT03XuYA"
+        },
+        {
+          "title": "Forever Grey - Candy Knife (Official Music Video)",
+          "artist": "Forever Grey",
+          "duration": 208.0,
+          "url": "https://www.youtube.com/watch?v=cuJyrSOLzYo",
+          "video_id": "cuJyrSOLzYo"
+        },
+        {
+          "title": "Vestron Vulture - 77221 (Official Video)",
+          "artist": "Vestron Vulture",
+          "duration": 189.0,
+          "url": "https://www.youtube.com/watch?v=jKsr_9Edsds",
+          "video_id": "jKsr_9Edsds"
+        },
+        {
+          "title": "Забери",
+          "artist": "Улица Восток",
+          "duration": 198.0,
+          "url": "https://www.youtube.com/watch?v=JBESK0yOjxI",
+          "video_id": "JBESK0yOjxI"
+        },
+        {
+          "title": "feral",
+          "artist": "Obskuros",
+          "duration": 133.0,
+          "url": "https://www.youtube.com/watch?v=61R2Us3Ipxc",
+          "video_id": "61R2Us3Ipxc"
+        },
+        {
+          "title": "Solo fue un Sueño",
+          "artist": "Obskuros",
+          "duration": 186.0,
+          "url": "https://www.youtube.com/watch?v=36tCBb8IC3E",
+          "video_id": "36tCBb8IC3E"
+        },
+        {
+          "title": "gloom",
+          "artist": "flowerbabe",
+          "duration": 168.0,
+          "url": "https://www.youtube.com/watch?v=b9E-I_j2-zY",
+          "video_id": "b9E-I_j2-zY"
+        },
+        {
+          "title": "zzz",
+          "artist": "60 juno",
+          "duration": 178.0,
+          "url": "https://www.youtube.com/watch?v=xNwaybhPHYw",
+          "video_id": "xNwaybhPHYw"
+        },
+        {
+          "title": "Night Alive",
+          "artist": "Lure Division - Topic",
+          "duration": 183.0,
+          "url": "https://www.youtube.com/watch?v=MmfZ3fg1KeA",
+          "video_id": "MmfZ3fg1KeA"
+        },
+        {
+          "title": "Away",
+          "artist": "Lure Division - Topic",
+          "duration": 174.0,
+          "url": "https://www.youtube.com/watch?v=puSYkTUFbp8",
+          "video_id": "puSYkTUFbp8"
+        },
+        {
+          "title": "Donde Solíamos Bailar",
+          "artist": "Guerra Fría",
+          "duration": 214.0,
+          "url": "https://www.youtube.com/watch?v=k54cs5__o2w",
+          "video_id": "k54cs5__o2w"
+        },
+        {
+          "title": "candy",
+          "artist": "blood club",
+          "duration": 140.0,
+          "url": "https://www.youtube.com/watch?v=atjdideGmnc",
+          "video_id": "atjdideGmnc"
+        },
+        {
+          "title": "Killer",
+          "artist": "Mareux",
+          "duration": 187.0,
+          "url": "https://www.youtube.com/watch?v=KhjPhN2XTbs",
+          "video_id": "KhjPhN2XTbs"
+        },
+        {
+          "title": "Phantom",
+          "artist": "Vestron Vulture",
+          "duration": 198.0,
+          "url": "https://www.youtube.com/watch?v=P0uzELbI9UE",
+          "video_id": "P0uzELbI9UE"
+        },
+        {
+          "title": "New Wave Hookers",
+          "artist": "Vestron Vulture",
+          "duration": 231.0,
+          "url": "https://www.youtube.com/watch?v=eKKncJZrPak",
+          "video_id": "eKKncJZrPak"
+        },
+        {
+          "title": "Judas Effect",
+          "artist": "Vestron Vulture",
+          "duration": 192.0,
+          "url": "https://www.youtube.com/watch?v=-D-JmIGGECk",
+          "video_id": "-D-JmIGGECk"
+        },
+        {
+          "title": "Halloween",
+          "artist": "Vestron Vulture",
+          "duration": 152.0,
+          "url": "https://www.youtube.com/watch?v=ZyFclOkXziE",
+          "video_id": "ZyFclOkXziE"
+        },
+        {
+          "title": "DECEITS - One Day You'll Hurt As Much As Me (Official Music Video)",
+          "artist": "DECEITS",
+          "duration": 187.0,
+          "url": "https://www.youtube.com/watch?v=tA_aqqlOiuc",
+          "video_id": "tA_aqqlOiuc"
+        },
+        {
+          "title": "Mi Amor, Mi Vampira PT. II",
+          "artist": "DECEITS",
+          "duration": 177.0,
+          "url": "https://www.youtube.com/watch?v=vk_opp4B5cw",
+          "video_id": "vk_opp4B5cw"
+        },
+        {
+          "title": "Esperando",
+          "artist": "Vacíos Cuerpos",
+          "duration": 205.0,
+          "url": "https://www.youtube.com/watch?v=IQtC1aLUgW0",
+          "video_id": "IQtC1aLUgW0"
+        },
+        {
+          "title": "Невроз",
+          "artist": "Buerak - Topic",
+          "duration": 211.0,
+          "url": "https://www.youtube.com/watch?v=F87yAwGxGWk",
+          "video_id": "F87yAwGxGWk"
+        },
+        {
+          "title": "за окном",
+          "artist": "plenka",
+          "duration": 215.0,
+          "url": "https://www.youtube.com/watch?v=n1oPCIdabo4",
+          "video_id": "n1oPCIdabo4"
+        },
+        {
+          "title": "Буерак — Рожа",
+          "artist": "Буерак",
+          "duration": 179.0,
+          "url": "https://www.youtube.com/watch?v=cgDRjrXD4Rk",
+          "video_id": "cgDRjrXD4Rk"
+        },
+        {
+          "title": "В бане",
+          "artist": "Buerak - Topic",
+          "duration": 136.0,
+          "url": "https://www.youtube.com/watch?v=TBctADGYVEI",
+          "video_id": "TBctADGYVEI"
+        },
+        {
+          "title": "Не предавай себя",
+          "artist": "Buerak - Topic",
+          "duration": 158.0,
+          "url": "https://www.youtube.com/watch?v=JUV81vTVMzs",
+          "video_id": "JUV81vTVMzs"
+        },
+        {
+          "title": "Когда душе твоей больно (Arknights Image Song)",
+          "artist": "Ploho Ploho",
+          "duration": 255.0,
+          "url": "https://www.youtube.com/watch?v=VpVXFUzXQZY",
+          "video_id": "VpVXFUzXQZY"
+        },
+        {
+          "title": "Твоим снегом",
+          "artist": "Давай на ты",
+          "duration": 258.0,
+          "url": "https://www.youtube.com/watch?v=PT9lOBBi4xU",
+          "video_id": "PT9lOBBi4xU"
+        },
+        {
+          "title": "Face Myself Again",
+          "artist": "Jfarrari",
+          "duration": 173.0,
+          "url": "https://www.youtube.com/watch?v=O25kFk8X5ZE",
+          "video_id": "O25kFk8X5ZE"
+        },
+        {
+          "title": "Улица Восток - Забери",
+          "artist": "Улица Восток",
+          "duration": 204.0,
+          "url": "https://www.youtube.com/watch?v=fd-HcF-0m_A",
+          "video_id": "fd-HcF-0m_A"
+        },
+        {
+          "title": "Дети Осени",
+          "artist": "Улица Восток",
+          "duration": 180.0,
+          "url": "https://www.youtube.com/watch?v=tqE7pNldr94",
+          "video_id": "tqE7pNldr94"
+        },
+        {
+          "title": "Ночь-Змея",
+          "artist": "Улица Восток",
+          "duration": 213.0,
+          "url": "https://www.youtube.com/watch?v=XiCSmlBPYRE",
+          "video_id": "XiCSmlBPYRE"
+        },
+        {
+          "title": "Никого не люблю (Слова - З. Гиппиус)",
+          "artist": "FIZICA - Topic",
+          "duration": 172.0,
+          "url": "https://www.youtube.com/watch?v=a0aNAQSJnu0",
+          "video_id": "a0aNAQSJnu0"
+        },
+        {
+          "title": "Not Much To Say",
+          "artist": "Shadows Hold",
+          "duration": 241.0,
+          "url": "https://www.youtube.com/watch?v=7f9ACakrGmY",
+          "video_id": "7f9ACakrGmY"
+        },
+        {
+          "title": "Vacíos Cuerpos - Volviéndome Loco (Video Oficial)",
+          "artist": "Vacíos Cuerpos",
+          "duration": 166.0,
+          "url": "https://www.youtube.com/watch?v=TqbLI-TXBXM",
+          "video_id": "TqbLI-TXBXM"
+        },
+        {
+          "title": "SADSVIT x FIINKA H265 LONG",
+          "artist": "FІЇNKA",
+          "duration": 189.0,
+          "url": "https://www.youtube.com/watch?v=aau4OiGcr20",
+          "video_id": "aau4OiGcr20"
+        },
+        {
+          "title": "Уходит",
+          "artist": "Улица Восток",
+          "duration": 158.0,
+          "url": "https://www.youtube.com/watch?v=uvL1niK36a8",
+          "video_id": "uvL1niK36a8"
+        },
+        {
+          "title": "Yearn for Me",
+          "artist": "Misery Mile",
+          "duration": 158.0,
+          "url": "https://www.youtube.com/watch?v=93MGmQ-4f4o",
+          "video_id": "93MGmQ-4f4o"
+        },
+        {
+          "title": "Obscenes",
+          "artist": "Obsidian Graves - Topic",
+          "duration": 276.0,
+          "url": "https://www.youtube.com/watch?v=kk_JudK5Lmw",
+          "video_id": "kk_JudK5Lmw"
+        },
+        {
+          "title": "Fantasmas",
+          "artist": "Twin Tribes",
+          "duration": 191.0,
+          "url": "https://www.youtube.com/watch?v=9KkZ1f4_CF0",
+          "video_id": "9KkZ1f4_CF0"
+        },
+        {
+          "title": "Love Killer",
+          "artist": "Vacíos Cuerpos",
+          "duration": 162.0,
+          "url": "https://www.youtube.com/watch?v=wGWg0Kb9M-g",
+          "video_id": "wGWg0Kb9M-g"
+        },
+        {
+          "title": "Volviéndome Loco",
+          "artist": "Vacíos Cuerpos",
+          "duration": 160.0,
+          "url": "https://www.youtube.com/watch?v=lswUPZUCxPc",
+          "video_id": "lswUPZUCxPc"
+        },
+        {
+          "title": "Ansiedad",
+          "artist": "Sin Señales - Topic",
+          "duration": 160.0,
+          "url": "https://www.youtube.com/watch?v=Bsj3dP09eF0",
+          "video_id": "Bsj3dP09eF0"
+        },
+        {
+          "title": "Нет пути назад",
+          "artist": "AN - Topic",
+          "duration": 152.0,
+          "url": "https://www.youtube.com/watch?v=dDI83wAdd_o",
+          "video_id": "dDI83wAdd_o"
+        },
+        {
+          "title": "Тоска",
+          "artist": "Molchat Doma",
+          "duration": 190.0,
+          "url": "https://www.youtube.com/watch?v=1Gw3ZbXcF00",
+          "video_id": "1Gw3ZbXcF00"
+        },
+        {
+          "title": "Рельсы",
+          "artist": "Где Фантом? / Gde Fantom?",
+          "duration": 152.0,
+          "url": "https://www.youtube.com/watch?v=hIb4T3Jl9dQ",
+          "video_id": "hIb4T3Jl9dQ"
+        },
+        {
+          "title": "Afuera Está Lloviendo",
+          "artist": "Guerra Fría",
+          "duration": 224.0,
+          "url": "https://www.youtube.com/watch?v=I0w-RHp6v9o",
+          "video_id": "I0w-RHp6v9o"
+        },
+        {
+          "title": "Summer Vibes",
+          "artist": "Past Day",
+          "duration": 126.0,
+          "url": "https://www.youtube.com/watch?v=xcljeqNfYwI",
+          "video_id": "xcljeqNfYwI"
+        },
+        {
+          "title": "It Follows",
+          "artist": "Cokasian",
+          "duration": 171.0,
+          "url": "https://www.youtube.com/watch?v=TZE_VRg-9uk",
+          "video_id": "TZE_VRg-9uk"
+        },
+        {
+          "title": "Пепси-Кола",
+          "artist": "PERMSKY KRAY",
+          "duration": 171.0,
+          "url": "https://www.youtube.com/watch?v=hdfexQY3mhg",
+          "video_id": "hdfexQY3mhg"
+        },
+        {
+          "title": "Снова я Курю",
+          "artist": "PERMSKY KRAY",
+          "duration": 148.0,
+          "url": "https://www.youtube.com/watch?v=zyWHP8UEj-Q",
+          "video_id": "zyWHP8UEj-Q"
+        },
+        {
+          "title": "Покемон",
+          "artist": "Братство Атома",
+          "duration": 186.0,
+          "url": "https://www.youtube.com/watch?v=-QtVPtwTQyI",
+          "video_id": "-QtVPtwTQyI"
+        },
+        {
+          "title": "Burnin'",
+          "artist": "Crypto - Topic",
+          "duration": 155.0,
+          "url": "https://www.youtube.com/watch?v=frpOuLk3rTQ",
+          "video_id": "frpOuLk3rTQ"
+        },
+        {
+          "title": "Долго и Счастливо II",
+          "artist": "Norma Tale",
+          "duration": 183.0,
+          "url": "https://www.youtube.com/watch?v=ytD0D3SeKMQ",
+          "video_id": "ytD0D3SeKMQ"
+        },
+        {
+          "title": "Malas Lenguas",
+          "artist": "Rose se fue - Topic",
+          "duration": 197.0,
+          "url": "https://www.youtube.com/watch?v=Q79BUqz0R9I",
+          "video_id": "Q79BUqz0R9I"
+        },
+        {
+          "title": "BORN FROM NOTHING",
+          "artist": "We Came As Romans",
+          "duration": 204.0,
+          "url": "https://www.youtube.com/watch?v=M7Ebe300U2I",
+          "video_id": "M7Ebe300U2I"
+        },
+        {
+          "title": "Не ходи гулять со мной",
+          "artist": "HELVEGEN",
+          "duration": 194.0,
+          "url": "https://www.youtube.com/watch?v=1ltqS0OF0o8",
+          "video_id": "1ltqS0OF0o8"
+        },
+        {
+          "title": "BEA-D Theme 2.0",
+          "artist": "Братство Атома",
+          "duration": 171.0,
+          "url": "https://www.youtube.com/watch?v=czVbKfg4QKA",
+          "video_id": "czVbKfg4QKA"
+        },
+        {
+          "title": "Белые вороны",
+          "artist": "Norma Tale",
+          "duration": 170.0,
+          "url": "https://www.youtube.com/watch?v=8bHyKsBluhI",
+          "video_id": "8bHyKsBluhI"
+        },
+        {
+          "title": "Nobody",
+          "artist": "Братство Атома",
+          "duration": 219.0,
+          "url": "https://www.youtube.com/watch?v=7HQU8Z3XDf0",
+          "video_id": "7HQU8Z3XDf0"
+        },
+        {
+          "title": "Общий сбор",
+          "artist": "Братство Атома",
+          "duration": 200.0,
+          "url": "https://www.youtube.com/watch?v=a7poBqMsbI8",
+          "video_id": "a7poBqMsbI8"
+        },
+        {
+          "title": "Horizon",
+          "artist": "Human Tetris - Topic",
+          "duration": 238.0,
+          "url": "https://www.youtube.com/watch?v=HWPLnTRCd50",
+          "video_id": "HWPLnTRCd50"
+        },
         {
           "title": "Amanece En Mi Tumba",
           "artist": "Vacíos Cuerpos",
@@ -30141,7 +32808,7 @@
         },
         {
           "title": "The First Day Of Fall",
-          "artist": "DECEITS - Topic",
+          "artist": "DECEITS",
           "duration": 163.0,
           "url": "https://www.youtube.com/watch?v=9iMmx4enfyY",
           "video_id": "9iMmx4enfyY"
@@ -30323,7 +32990,7 @@
         },
         {
           "title": "Spektakl Okonchen",
-          "artist": "Chernikovskaya Hata - Topic",
+          "artist": "CHERNIKOVSKAYA HATA",
           "duration": 193.0,
           "url": "https://www.youtube.com/watch?v=1-U_cbzlCu4",
           "video_id": "1-U_cbzlCu4"
@@ -30358,7 +33025,7 @@
         },
         {
           "title": "Waste Away",
-          "artist": "Closed Tear - Topic",
+          "artist": "CLOSED TEAR - Topic",
           "duration": 135.0,
           "url": "https://www.youtube.com/watch?v=zi1TL0o7abU",
           "video_id": "zi1TL0o7abU"
@@ -30432,53 +33099,11 @@
           "duration": 174.0,
           "url": "https://www.youtube.com/watch?v=KAqDh2J-KOA",
           "video_id": "KAqDh2J-KOA"
-        },
-        {
-          "title": "Horizon",
-          "artist": "Human Tetris - Topic",
-          "duration": 238.0,
-          "url": "https://www.youtube.com/watch?v=HWPLnTRCd50",
-          "video_id": "HWPLnTRCd50"
-        },
-        {
-          "title": "Общий сбор",
-          "artist": "Братство Атома",
-          "duration": 200.0,
-          "url": "https://www.youtube.com/watch?v=a7poBqMsbI8",
-          "video_id": "a7poBqMsbI8"
-        },
-        {
-          "title": "Nobody",
-          "artist": "Братство Атома",
-          "duration": 219.0,
-          "url": "https://www.youtube.com/watch?v=7HQU8Z3XDf0",
-          "video_id": "7HQU8Z3XDf0"
-        },
-        {
-          "title": "Белые вороны",
-          "artist": "Norma Tale",
-          "duration": 170.0,
-          "url": "https://www.youtube.com/watch?v=8bHyKsBluhI",
-          "video_id": "8bHyKsBluhI"
-        },
-        {
-          "title": "BEA-D Theme 2.0",
-          "artist": "Братство Атома",
-          "duration": 171.0,
-          "url": "https://www.youtube.com/watch?v=czVbKfg4QKA",
-          "video_id": "czVbKfg4QKA"
-        },
-        {
-          "title": "Не ходи гулять со мной",
-          "artist": "HELVEGEN",
-          "duration": 194.0,
-          "url": "https://www.youtube.com/watch?v=1ltqS0OF0o8",
-          "video_id": "1ltqS0OF0o8"
         }
       ],
-      "track_count": 59,
-      "added_at": "2026-09-26T19:15:42",
-      "last_accessed": "2026-09-26T19:22:51"
+      "track_count": 265,
+      "added_at": "2026-11-25T22:47:42",
+      "last_accessed": "2026-11-25T23:11:05"
     }
   ]
 }

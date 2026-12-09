@@ -38,6 +38,9 @@
         <a href="#" class="sub-tab" data-m3u-subtab="edit">
             ✎ Editar M3U
         </a>
+        <a href="#" class="sub-tab" data-m3u-subtab="from-pc">
+            💻 Desde PC (v3.9)
+        </a>
     </div>
 
     <!-- ============================================
@@ -200,9 +203,84 @@
             </div>
         </div>
     </div>
+
+    <!-- ============================================
+         SUB-PESTAÑA 3: DESDE PC (v3.9)
+         Genera M3U usando la música del PC, sin necesidad del Hiby.
+         ============================================ -->
+    <div id="m3u-subtab-from-pc" class="sub-content" style="display:none;">
+        <div class="local-status" style="margin-bottom:16px;">
+            <span class="status-icon">💻</span>
+            <div style="flex:1;">
+                <strong>Generar M3U desde tu PC</strong><br>
+                <span style="font-size:12px; color:var(--text-secondary);">
+                    v3.9: genera M3U usando la música que ya tienes descargada en tu PC.
+                    No necesitas conectar el Hiby. El M3U se nombra con el nombre de la
+                    playlist y las rutas son relativas (compatible con cualquier reproductor).
+                    Después puedes copiar los .m3u a <code>G:\playlist_data\</code> del Hiby.
+                </span>
+            </div>
+        </div>
+
+        <!-- Carpeta de música del PC -->
+        <div class="folder-picker" style="margin-bottom:8px;">
+            <input type="text" id="m3u-pc-music-folder" class="folder-input"
+                   placeholder="Carpeta de música del PC (ej: C:\Users\Matias\Music\Flac)">
+            <button id="m3u-pc-browse-music" class="btn btn-secondary">Explorar</button>
+        </div>
+
+        <!-- Carpeta de output (opcional) -->
+        <div class="folder-picker" style="margin-bottom:8px;">
+            <input type="text" id="m3u-pc-output-folder" class="folder-input"
+                   placeholder="Carpeta donde guardar los .m3u (vacío = misma que música)">
+            <button id="m3u-pc-browse-output" class="btn btn-secondary">Explorar</button>
+        </div>
+
+        <!-- Selector de playlist + botones -->
+        <div class="filter-bar" style="margin-bottom:12px;">
+            <select id="m3u-pc-playlist" class="filter-select" style="flex:1;">
+                <option value="">— Elegir playlist —</option>
+            </select>
+            <button id="m3u-pc-preview" class="btn btn-secondary">👁 Previsualizar</button>
+            <button id="m3u-pc-save" class="btn btn-primary">💾 Guardar M3U</button>
+            <button id="m3u-pc-generate-all" class="btn btn-primary" title="Genera M3U para todas las playlists guardadas">💾 Generar todas</button>
+        </div>
+
+        <!-- Stats -->
+        <div id="m3u-pc-stats" class="stats-bar hidden">
+            <div class="stat">
+                <span class="stat-label">Total en playlist</span>
+                <span class="stat-value" id="m3u-pc-stat-total">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Encontradas en PC</span>
+                <span class="stat-value" id="m3u-pc-stat-matched" style="color: var(--accent);">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Faltantes</span>
+                <span class="stat-value" id="m3u-pc-stat-missing" style="color: var(--danger);">0</span>
+            </div>
+        </div>
+
+        <!-- Preview del M3U -->
+        <div id="m3u-pc-preview-section" class="hidden" style="margin-top:12px;">
+            <h3 style="font-size:14px; margin-bottom:8px;">
+                Previsualización <span id="m3u-pc-filename" style="color:var(--text-muted); font-weight:normal;"></span>
+            </h3>
+            <textarea id="m3u-pc-preview-content" class="form-input"
+                      style="width:100%; height:280px; font-family:var(--font-mono, monospace); font-size:11px;"
+                      readonly></textarea>
+        </div>
+
+        <!-- Resultado de "Generar todas" -->
+        <div id="m3u-pc-result-section" class="hidden" style="margin-top:16px;">
+            <h3 style="font-size:14px; margin-bottom:8px;">Resultado</h3>
+            <div id="m3u-pc-result-content"></div>
+        </div>
+    </div>
 </section>
 {% endblock %}
 
 {% block scripts %}
-<script src="{{ url_for('static', filename='js/m3u_hiby.js') }}?v=219"></script>
+<script src="{{ url_for('static', filename='js/m3u_hiby.js') }}?v=222"></script>
 {% endblock %}

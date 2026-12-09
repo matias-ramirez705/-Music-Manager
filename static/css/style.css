@@ -2403,6 +2403,19 @@ details summary:hover {
     border: 1px solid var(--warning);
 }
 
+/* v3.8: aviso "ya en su lugar" — azul claro, positivo */
+.action-already {
+    background: rgba(52, 152, 219, 0.15);
+    color: #5dade2;
+    border: 1px solid #3498db;
+}
+
+/* v3.8: fila con canción "ya en su lugar" atenuada levemente para
+   indicar que no se va a mover */
+tr.move-row-already td {
+    opacity: 0.85;
+}
+
 /* Conflictos */
 #conflicts-section {
     background: rgba(255, 165, 0, 0.05);

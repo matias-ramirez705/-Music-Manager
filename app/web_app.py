@@ -91,6 +91,8 @@ from spotiflac_dummy import (
 from m3u_generator import (
     generate_m3u, parse_m3u, save_m3u, rebuild_m3u_from_tracks,
     list_m3u_files, read_m3u_file,
+    # v3.9: generar M3U desde carpeta del PC (sin Hiby conectado)
+    generate_m3u_from_folder, generate_all_m3u_from_folder,
 )
 # v3.28: Matches manuales para canciones que la comparación automática no detecta
 from manual_matches import (
@@ -2316,6 +2318,145 @@ def create_app():
             return jsonify({'success': False, 'error': 'Archivo no existe.'}), 404
         except Exception as e:
             return jsonify({'success': False, 'error': str(e)}), 500
+
+    # ==================================================================
+    # API: M3U DESDE CARPETA DEL PC (v3.9)
+    # Genera M3U usando la música del PC (sin necesidad del Hiby).
+    # ==================================================================
+
+    @app.route('/api/m3u/from-folder/preview', methods=['POST'])
+    def api_m3u_from_folder_preview():
+        """
+        v3.9: Previsualiza un M3U generado desde una carpeta del PC.
+        NO guarda el archivo.
+
+        Body:
+            {
+                "playlist_id": "abc123",
+                "music_folder": "C:\\Users\\Matias\\Music\\Flac",
+                "output_folder": "C:\\Users\\Matias\\Music\\Flac\\playlists"  # opcional
+            }
+
+        Returns:
+            {
+                "m3u_content": str,
+                "m3u_filename": str,
+                "matched": int, "missing": int, "total": int,
+                "missing_tracks": [...],
+                "error": str | None
+            }
+        """
+        data = request.get_json(silent=True) or {}
+        playlist_id = data.get('playlist_id', '').strip()
+        music_folder = data.get('music_folder', '').strip()
+        output_folder = data.get('output_folder', '').strip() or None
+
+        if not playlist_id:
+            return jsonify({'error': 'Falta playlist_id.'}), 400
+        if not music_folder:
+            return jsonify({'error': 'Falta music_folder.'}), 400
+
+        try:
+            pl = get_playlist(playlist_id)
+            if not pl:
+                return jsonify({'error': 'Playlist no encontrada.'}), 404
+            result = generate_m3u_from_folder(pl, music_folder, output_folder)
+            if result.get('error'):
+                return jsonify({'error': result['error']}), 400
+            return jsonify(result)
+        except Exception as e:
+            return jsonify({'error': f'Error: {str(e)}'}), 500
+
+    @app.route('/api/m3u/from-folder/save', methods=['POST'])
+    def api_m3u_from_folder_save():
+        """
+        v3.9: Genera y guarda UN M3U desde una carpeta del PC.
+
+        Body:
+            {
+                "playlist_id": "abc123",
+                "music_folder": "C:\\Users\\Matias\\Music\\Flac",
+                "output_folder": "..."  # opcional, default = music_folder
+            }
+
+        Returns:
+            { "success": bool, "m3u_path": str, "matched": int, "missing": int,
+              "total": int, "error": str | None }
+        """
+        data = request.get_json(silent=True) or {}
+        playlist_id = data.get('playlist_id', '').strip()
+        music_folder = data.get('music_folder', '').strip()
+        output_folder = data.get('output_folder', '').strip() or None
+
+        if not playlist_id:
+            return jsonify({'error': 'Falta playlist_id.'}), 400
+        if not music_folder:
+            return jsonify({'error': 'Falta music_folder.'}), 400
+
+        try:
+            pl = get_playlist(playlist_id)
+            if not pl:
+                return jsonify({'error': 'Playlist no encontrada.'}), 404
+            result = generate_m3u_from_folder(pl, music_folder, output_folder)
+            if result.get('error'):
+                return jsonify({'error': result['error']}), 400
+
+            # Guardar
+            out_dir = output_folder or music_folder
+            if not os.path.isdir(out_dir):
+                os.makedirs(out_dir, exist_ok=True)
+            m3u_path = os.path.join(out_dir, result['m3u_filename'])
+            with open(m3u_path, 'w', encoding='utf-8') as f:
+                f.write(result['m3u_content'])
+
+            return jsonify({
+                'success': True,
+                'm3u_path': m3u_path,
+                'm3u_filename': result['m3u_filename'],
+                'matched': result['matched'],
+                'missing': result['missing'],
+                'total': result['total'],
+                'error': None,
+            })
+        except Exception as e:
+            return jsonify({'error': f'Error al guardar: {str(e)}'}), 500
+
+    @app.route('/api/m3u/from-folder/generate-all', methods=['POST'])
+    def api_m3u_from_folder_generate_all():
+        """
+        v3.9: Genera M3U para TODAS las playlists guardadas, usando una
+        carpeta del PC como fuente de música.
+
+        Body:
+            {
+                "music_folder": "C:\\Users\\Matias\\Music\\Flac",
+                "output_folder": "..."  # opcional, default = music_folder
+            }
+
+        Returns:
+            { "generated": int, "errors": [...], "details": [...], "error": str | None }
+        """
+        data = request.get_json(silent=True) or {}
+        music_folder = data.get('music_folder', '').strip()
+        output_folder = data.get('output_folder', '').strip() or None
+
+        if not music_folder:
+            return jsonify({'error': 'Falta music_folder.'}), 400
+
+        try:
+            playlists = list_playlists()
+            # Cargar tracks de cada playlist
+            full_playlists = []
+            for p in playlists:
+                pl = get_playlist(p['id'])
+                if pl:
+                    full_playlists.append(pl)
+            result = generate_all_m3u_from_folder(full_playlists, music_folder, output_folder)
+            if result.get('error'):
+                return jsonify({'error': result['error']}), 400
+            return jsonify(result)
+        except Exception as e:
+            return jsonify({'error': f'Error: {str(e)}'}), 500
 
     # ==================================================================
     # API: MATCHES MANUALES (v3.28)

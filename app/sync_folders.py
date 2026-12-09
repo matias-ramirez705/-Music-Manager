@@ -81,8 +81,28 @@ def _normalize(s):
     return s
 
 
+def _normalize_path(p):
+    """v3.7.6: Normaliza una ruta relativa para usar como match_key fallback.
+    Case-insensitive (Windows), separadores unificados, sin extension."""
+    if not p:
+        return ''
+    p = p.replace('\\', '/').lower().strip('/')
+    # Quitar extensión para que "song.flac" y "song.mp3" se consideren el mismo
+    # archivo si están en la misma ruta
+    if '.' in p.rsplit('/', 1)[-1]:
+        p = p.rsplit('.', 1)[0]
+    return p
+
+
 def _match_key(title, artist):
-    """Devuelve la clave usada para identificar 'la misma canción'."""
+    """Devuelve la clave usada para identificar 'la misma canción'.
+
+    v3.7.6: NUNCA devuelve None. Si el título se normaliza a vacío
+    (tags corruptos, archivo sin título legible, nombre con solo
+    símbolos), se devuelve None y el caller (_enrich_file) usa la
+    ruta relativa como fallback. Eso evita que archivos "sin título"
+    se ignoren completamente en el análisis y causen DELETE fantasmas.
+    """
     t = _normalize(title)
     a = _normalize(artist)
     if not t:
@@ -158,7 +178,13 @@ def _enrich_file(f, root_folder):
         'size_str': human_size(f['size']),
         'rel_path': rel_path,
         'rel_dir': rel_dir,
-        'match_key': _match_key(title, artist),
+        # v3.7.6: si _match_key devuelve None (título vacío tras normalizar,
+        # tags corruptos, archivo sin título legible), usamos la ruta relativa
+        # normalizada como match_key fallback. Así el archivo NO se ignora
+        # en el análisis y se detecta correctamente como ADD/DELETE/MOVE.
+        # La clave fallback lleva un prefijo para que nunca colisione con
+        # un match_key real (que viene de título+artista).
+        'match_key': _match_key(title, artist) or ('__path__::' + _normalize_path(rel_path)),
         'artwork_hash': artwork_hash,
         'has_artwork': has_artwork,
         # Tags relevantes para comparar (como tupla hashable)

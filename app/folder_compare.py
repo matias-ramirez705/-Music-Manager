@@ -34,7 +34,14 @@ from scanner import human_size
 
 
 def _normalize(s):
-    """Normaliza un string para comparación (sin acentos, lowercase, etc.)."""
+    """Normaliza un string para comparación.
+
+    v3.7.6: MANTIENE caracteres Unicode (cirílico, japonés, chino, etc.).
+    Antes se usaba `[^a-z0-9\\s]` que eliminaba TODO lo no-ASCII, así que
+    títulos como "Тоска" o "怪物" se normalizaban a "" y se consideraban
+    "sin título", haciendo que el archivo se reportara como "solo en A" o
+    "solo en B" cuando en realidad existía en ambos lados.
+    """
     if not s:
         return ''
     s = unicodedata.normalize('NFD', s)
@@ -43,7 +50,8 @@ def _normalize(s):
     s = re.sub(r'\([^)]*\)', '', s)
     s = re.sub(r'\[[^]]*\]', '', s)
     s = re.sub(r'\b(feat|ft)\b\.?', '', s)
-    s = re.sub(r'[^a-z0-9\s]', '', s)
+    # v3.7.6: mantener letras y dígitos Unicode (NO solo ASCII).
+    s = re.sub(r'[^\w\s]', '', s, flags=re.UNICODE)
     s = re.sub(r'\s+', ' ', s).strip()
     return s
 

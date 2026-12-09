@@ -16,6 +16,8 @@ const btnBrowseBase = document.getElementById('btn-browse-base');
 const btnPreview = document.getElementById('btn-preview');
 const duplicatePolicy = document.getElementById('duplicate-policy');
 const moveUnmatched = document.getElementById('move-unmatched');
+const playlistFilter = document.getElementById('playlist-filter');   // v3.8
+const skipAlreadyInFolder = document.getElementById('skip-already-in-folder');  // v3.8
 const planSummary = document.getElementById('plan-summary');
 const conflictsSection = document.getElementById('conflicts-section');
 const conflictsList = document.getElementById('conflicts-list');
@@ -64,6 +66,22 @@ async function loadAllPlaylists() {
     try {
         const data = await getJSON('/api/saved-playlists');
         allPlaylists = data.playlists || [];
+        // v3.8: llenar el select de playlist-filter
+        if (playlistFilter) {
+            // Conservar la opción "Todas" y la selección actual
+            const currentValue = playlistFilter.value;
+            playlistFilter.innerHTML = '<option value="">— Todas las playlists —</option>';
+            allPlaylists.forEach(p => {
+                const opt = document.createElement('option');
+                opt.value = p.id;
+                opt.textContent = `${p.name} (${p.platform === 'youtube' ? 'YT' : 'SP'})`;
+                playlistFilter.appendChild(opt);
+            });
+            // Restaurar selección si sigue existiendo
+            if (currentValue && Array.from(playlistFilter.options).some(o => o.value === currentValue)) {
+                playlistFilter.value = currentValue;
+            }
+        }
     } catch (e) {
         allPlaylists = [];
     }
@@ -95,6 +113,9 @@ async function generatePlan() {
         const options = {
             move_unmatched: moveUnmatched ? moveUnmatched.checked : false,
             duplicate_policy: duplicatePolicy ? duplicatePolicy.value : 'ask',
+            // v3.8: opciones nuevas
+            playlist_filter: playlistFilter ? playlistFilter.value : '',
+            skip_if_already_in_playlist_folder: skipAlreadyInFolder ? skipAlreadyInFolder.checked : true,
         };
         const plan = await postJSON('/api/organizer/preview', {
             base_dir: baseDir,
@@ -122,6 +143,15 @@ function renderPlan(plan) {
     document.getElementById('stat-single').textContent = plan.single_playlist_count;
     document.getElementById('stat-multi').textContent = plan.multi_playlist_count;
     document.getElementById('stat-unmatched').textContent = plan.unmatched_count;
+    // v3.8: nuevos stats
+    const statAlready = document.getElementById('stat-already-in-place');
+    if (statAlready) statAlready.textContent = plan.already_in_place_count || 0;
+    const statFiltered = document.getElementById('stat-filtered-out');
+    const statFilteredWrap = document.getElementById('stat-filtered-out-wrap');
+    if (statFiltered) statFiltered.textContent = plan.filtered_out_count || 0;
+    if (statFilteredWrap) {
+        statFilteredWrap.style.display = (plan.filtered_out_count || 0) > 0 ? '' : 'none';
+    }
     planSummary.classList.remove('hidden');
 
     // Render TODAS las canciones en la tabla (modo individual + plan)
@@ -148,6 +178,10 @@ function renderMovesTable(moves) {
 
     moves.forEach((m, idx) => {
         const tr = document.createElement('tr');
+        // v3.8: clase extra si la canción ya está en su carpeta
+        if (m.reason === 'already_in_place') {
+            tr.classList.add('move-row-already');
+        }
         const file = m.file || {};
         const fileName = file.name || '';
         const artist = file.artist || 'Desconocido';
@@ -190,7 +224,11 @@ function renderMovesTable(moves) {
         // Columna "Acción": boton mover individual + estado del plan
         let actionHtml = '';
         const plannedAction = m.action;  // 'move', 'copy', 'skip', 'ask'
-        if (plannedAction === 'move') {
+        const reason = m.reason;  // v3.8: 'already_in_place' o null
+        if (reason === 'already_in_place') {
+            // v3.8: aviso visual "ya en su lugar"
+            actionHtml = `<span class="move-action action-already" title="Esta canción ya está dentro de la carpeta de su playlist">✓ Ya en su lugar</span>`;
+        } else if (plannedAction === 'move') {
             actionHtml = `<span class="move-action action-move">🔄 Plan: mover</span>`;
         } else if (plannedAction === 'copy') {
             actionHtml = `<span class="move-action action-copy">📄 Plan: copiar</span>`;

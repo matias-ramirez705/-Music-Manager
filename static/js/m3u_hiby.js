@@ -43,9 +43,20 @@ document.addEventListener('DOMContentLoaded', () => {
             document.querySelectorAll('[data-m3u-subtab]').forEach(t => t.classList.toggle('active', t === tab));
             $('m3u-subtab-generate').classList.toggle('hidden', target !== 'generate');
             $('m3u-subtab-edit').classList.toggle('hidden', target !== 'edit');
+            // v3.9: 3ª subpestaña "Desde PC"
+            const fromPc = $('m3u-subtab-from-pc');
+            if (fromPc) {
+                fromPc.style.display = (target === 'from-pc') ? '' : 'none';
+            }
             if (target === 'edit') {
                 // Cargar playlists en el selector
                 loadPlaylistsForSelect();
+            }
+            if (target === 'from-pc') {
+                // v3.9: cargar playlists en el selector de "Desde PC"
+                loadPlaylistsForPcSelect();
+                // Auto-rellenar carpeta de música si está vacío y hay último escaneo
+                autoFillPcMusicFolder();
             }
         });
     });
@@ -57,6 +68,18 @@ document.addEventListener('DOMContentLoaded', () => {
     $('btn-m3u-save').addEventListener('click', saveM3UFile);
     $('m3u-filename').addEventListener('input', updateSaveButton);
     $('m3u-save-folder').addEventListener('input', updateSaveButton);
+
+    // v3.9: Sub-pestaña "Desde PC"
+    const pcBrowseMusic = $('m3u-pc-browse-music');
+    const pcBrowseOutput = $('m3u-pc-browse-output');
+    const pcPreview = $('m3u-pc-preview');
+    const pcSave = $('m3u-pc-save');
+    const pcGenerateAll = $('m3u-pc-generate-all');
+    if (pcBrowseMusic) pcBrowseMusic.addEventListener('click', () => browseFolder('m3u-pc-music-folder'));
+    if (pcBrowseOutput) pcBrowseOutput.addEventListener('click', () => browseFolder('m3u-pc-output-folder'));
+    if (pcPreview) pcPreview.addEventListener('click', previewM3uFromPc);
+    if (pcSave) pcSave.addEventListener('click', saveM3uFromPc);
+    if (pcGenerateAll) pcGenerateAll.addEventListener('click', generateAllM3uFromPc);
 
     // Cargar playlists en el selector
     loadPlaylistsForSelect();
@@ -361,5 +384,185 @@ async function deleteM3U(filePath, filename) {
         }
     } catch (e) {
         showToast('Error: ' + e.message, 'error');
+    }
+}
+
+
+// ======================================================================
+// v3.9: SUB-PESTAÑA "DESDE PC"
+// Genera M3U usando la música del PC, sin necesidad del Hiby.
+// ======================================================================
+
+async function loadPlaylistsForPcSelect() {
+    const select = $('m3u-pc-playlist');
+    if (!select) return;
+    try {
+        const data = await getJSON('/api/saved-playlists');
+        const playlists = data.playlists || [];
+        select.innerHTML = '<option value="">— Elegir playlist —</option>';
+        playlists.forEach(p => {
+            const opt = document.createElement('option');
+            opt.value = p.id;
+            opt.textContent = `${p.name} (${p.platform === 'youtube' ? 'YT' : 'SP'}) — ${p.track_count || 0} canciones`;
+            select.appendChild(opt);
+        });
+    } catch (e) {
+        select.innerHTML = '<option value="">Error al cargar playlists</option>';
+    }
+}
+
+async function autoFillPcMusicFolder() {
+    const input = $('m3u-pc-music-folder');
+    if (!input || input.value.trim()) return;
+    try {
+        const data = await getJSON('/api/last-scan');
+        if (data && data.folder) {
+            input.value = data.folder;
+        }
+    } catch (e) {
+        // Sin último escaneo, no rellenar
+    }
+}
+
+async function previewM3uFromPc() {
+    const playlistId = $('m3u-pc-playlist').value;
+    const musicFolder = $('m3u-pc-music-folder').value.trim();
+    const outputFolder = $('m3u-pc-output-folder').value.trim();
+
+    if (!playlistId) {
+        showToast('Elegí una playlist primero.', 'error');
+        return;
+    }
+    if (!musicFolder) {
+        showToast('Indicá la carpeta de música del PC.', 'error');
+        return;
+    }
+
+    const btn = $('m3u-pc-preview');
+    btn.disabled = true;
+    btn.textContent = 'Generando...';
+    try {
+        const body = { playlist_id: playlistId, music_folder: musicFolder };
+        if (outputFolder) body.output_folder = outputFolder;
+        const result = await postJSON('/api/m3u/from-folder/preview', body);
+        if (result.error) {
+            showToast(result.error, 'error', 5000);
+            return;
+        }
+        // Stats
+        $('m3u-pc-stat-total').textContent = result.total;
+        $('m3u-pc-stat-matched').textContent = result.matched;
+        $('m3u-pc-stat-missing').textContent = result.missing;
+        $('m3u-pc-stats').classList.remove('hidden');
+        // Preview
+        $('m3u-pc-filename').textContent = `(${result.m3u_filename})`;
+        $('m3u-pc-preview-content').value = result.m3u_content;
+        $('m3u-pc-preview-section').classList.remove('hidden');
+        // Guardar el estado para el botón "Guardar"
+        window._m3uPcLastPreview = { playlist_id: playlistId, music_folder: musicFolder, output_folder: outputFolder };
+    } catch (e) {
+        showToast('Error: ' + e.message, 'error', 5000);
+    } finally {
+        btn.disabled = false;
+        btn.textContent = '👁 Previsualizar';
+    }
+}
+
+async function saveM3uFromPc() {
+    const playlistId = $('m3u-pc-playlist').value;
+    const musicFolder = $('m3u-pc-music-folder').value.trim();
+    const outputFolder = $('m3u-pc-output-folder').value.trim();
+
+    if (!playlistId) {
+        showToast('Elegí una playlist primero.', 'error');
+        return;
+    }
+    if (!musicFolder) {
+        showToast('Indicá la carpeta de música del PC.', 'error');
+        return;
+    }
+
+    const btn = $('m3u-pc-save');
+    btn.disabled = true;
+    btn.textContent = 'Guardando...';
+    try {
+        const body = { playlist_id: playlistId, music_folder: musicFolder };
+        if (outputFolder) body.output_folder = outputFolder;
+        const result = await postJSON('/api/m3u/from-folder/save', body);
+        if (result.error) {
+            showToast(result.error, 'error', 5000);
+            return;
+        }
+        showToast(`✓ M3U guardado: ${result.m3u_filename} (${result.matched}/${result.total} canciones)`, 'success', 5000);
+        // Actualizar stats también
+        $('m3u-pc-stat-total').textContent = result.total;
+        $('m3u-pc-stat-matched').textContent = result.matched;
+        $('m3u-pc-stat-missing').textContent = result.missing;
+        $('m3u-pc-stats').classList.remove('hidden');
+    } catch (e) {
+        showToast('Error: ' + e.message, 'error', 5000);
+    } finally {
+        btn.disabled = false;
+        btn.textContent = '💾 Guardar M3U';
+    }
+}
+
+async function generateAllM3uFromPc() {
+    const musicFolder = $('m3u-pc-music-folder').value.trim();
+    const outputFolder = $('m3u-pc-output-folder').value.trim();
+
+    if (!musicFolder) {
+        showToast('Indicá la carpeta de música del PC.', 'error');
+        return;
+    }
+
+    if (!confirm(`¿Generar M3U para TODAS las playlists guardadas usando ${musicFolder}?`)) {
+        return;
+    }
+
+    const btn = $('m3u-pc-generate-all');
+    btn.disabled = true;
+    btn.textContent = 'Generando...';
+    try {
+        const body = { music_folder: musicFolder };
+        if (outputFolder) body.output_folder = outputFolder;
+        const result = await postJSON('/api/m3u/from-folder/generate-all', body);
+        if (result.error) {
+            showToast(result.error, 'error', 5000);
+            return;
+        }
+        // Mostrar resultado detallado
+        const content = $('m3u-pc-result-content');
+        let html = `<p>✓ ${result.generated} M3U generados.</p>`;
+        if (result.errors && result.errors.length > 0) {
+            html += `<p style="color:var(--danger);">⚠ ${result.errors.length} errores.</p>`;
+        }
+        if (result.details && result.details.length > 0) {
+            html += '<div class="table-container"><table class="music-table"><thead><tr>';
+            html += '<th>Playlist</th><th>Archivo</th><th>Encontradas</th><th>Faltantes</th><th>Total</th><th>Estado</th>';
+            html += '</tr></thead><tbody>';
+            result.details.forEach(d => {
+                const status = d.error
+                    ? `<span style="color:var(--danger);">✗ ${escapeHtml(d.error)}</span>`
+                    : `<span style="color:var(--accent);">✓ OK</span>`;
+                html += `<tr>
+                    <td>${escapeHtml(d.name)}</td>
+                    <td style="font-family:var(--font-mono,monospace); font-size:11px;">${escapeHtml(d.filename || d.m3u_path || '—')}</td>
+                    <td style="color:var(--accent);">${d.matched || 0}</td>
+                    <td style="color:var(--danger);">${d.missing || 0}</td>
+                    <td>${d.total || 0}</td>
+                    <td>${status}</td>
+                </tr>`;
+            });
+            html += '</tbody></table></div>';
+        }
+        content.innerHTML = html;
+        $('m3u-pc-result-section').classList.remove('hidden');
+        showToast(`✓ ${result.generated} M3U generados`, 'success', 4000);
+    } catch (e) {
+        showToast('Error: ' + e.message, 'error', 5000);
+    } finally {
+        btn.disabled = false;
+        btn.textContent = '💾 Generar todas';
     }
 }
